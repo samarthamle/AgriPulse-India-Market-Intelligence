@@ -1,0 +1,354 @@
+state,district,market,commodity,variety,grade,arrival_date,min_price,max_price,modal_price,low_min_price_flag,low_modal_price_flag,price_spread,wide_price_range_flag,anomaly_flag
+Haryana,Sirsa,Rania(Jiwan nagar) APMC,Potato,Other,Non-FAQ,2026-12-09,18.0,23.0,20.0,True,True,5.0,False,True
+Madhya Pradesh,Rajgarh,Jeerapur (F&V) APMC,Green Chilli,Green Chilly,Medium,2026-12-09,10.0,10.0,10.0,True,True,0.0,False,True
+Karnataka,Kalaburagi,Kalaburagi APMC,Tomato,Tomato,Local,2026-12-09,150.0,1250.0,700.0,False,False,1100.0,True,True
+Karnataka,Chikkaballapur,Chintamani APMC,Tomato,Tomato,Local,2026-12-09,266.0,1466.0,866.0,False,False,1200.0,True,True
+Madhya Pradesh,Indore,Indore(F&V) APMC,Brinjal,Brinjal,Local,2026-12-09,300.0,1000.0,600.0,False,False,700.0,True,True
+Maharashtra,Dharashiv,APMC Dharashiv,Chilly Capsicum,Other,Local,2026-12-09,1500.0,6000.0,3500.0,False,False,4500.0,True,True
+Madhya Pradesh,Ratlam,Jaora APMC,Onion,Onion,FAQ,2026-12-09,200.0,2350.0,1499.0,False,False,2150.0,True,True
+Madhya Pradesh,Ratlam,Ratlam APMC,Onion,Onion,FAQ,2026-12-09,100.0,2801.0,2000.0,False,False,2701.0,True,True
+Madhya Pradesh,Ratlam,Sailana APMC,Garlic,Garlic,FAQ,2026-12-09,3950.0,14200.0,6000.0,False,False,10250.0,True,True
+Gujarat,Anand,Khambhat(Veg Yard Khambhat) APMC,Potato,Desi,Local,2026-12-09,600.0,2000.0,1200.0,False,False,1400.0,True,True
+Gujarat,Mehsana,Mehsana(Mehsana Veg) APMC,Brinjal,Brinjal,Local,2026-12-09,500.0,2500.0,1700.0,False,False,2000.0,True,True
+Gujarat,Mehsana,Mehsana(Mehsana Veg) APMC,Cabbage,Cabbage,Local,2026-12-09,200.0,1000.0,750.0,False,False,800.0,True,True
+Gujarat,Rajkot,Gondal(Veg.market Gondal) APMC,Apple,Apple,Local,2026-12-09,3000.0,10000.0,6500.0,False,False,7000.0,True,True
+Gujarat,Rajkot,Gondal(Veg.market Gondal) APMC,Guava,Guava,Local,2026-12-09,1000.0,6500.0,3750.0,False,False,5500.0,True,True
+Gujarat,Rajkot,Gondal(Veg.market Gondal) APMC,Pomegranate,Pomogranate,Local,2026-12-09,1500.0,6000.0,3750.0,False,False,4500.0,True,True
+Gujarat,Rajkot,Gondal(Veg.market Gondal) APMC,Seetapal,Seethaphal,Local,2026-12-09,1000.0,6000.0,3500.0,False,False,5000.0,True,True
+Gujarat,Rajkot,Gondal(Veg.market Gondal) APMC,Lemon,Other,Local,2026-12-09,500.0,4500.0,2500.0,False,False,4000.0,True,True
+Karnataka,Gadag,Gadag APMC,Dry Chillies,Local,Medium,2026-12-09,14200.0,58600.0,29531.0,False,False,44400.0,True,True
+Gujarat,Surat,Surat APMC,Potato,Other,FAQ,2026-12-09,400.0,1850.0,1125.0,False,False,1450.0,True,True
+Gujarat,Surat,Surat APMC,Cabbage,Cabbage,FAQ,2026-12-09,400.0,2000.0,1200.0,False,False,1600.0,True,True
+Gujarat,Surat,Surat APMC,Cauliflower,Cauliflower,FAQ,2026-12-09,700.0,2500.0,1600.0,False,False,1800.0,True,True
+Maharashtra,Pune,APMC Pune,Onion,Local,Local,2026-12-09,1000.0,4500.0,2750.0,False,False,3500.0,True,True
+Maharashtra,Pune,APMC Indapur,Pomegranate,Other,Local,2026-12-09,1000.0,15100.0,4000.0,False,False,14100.0,True,True
+Maharashtra,Nagpur,APMC Hingna,Bhindi(Ladies Finger),Other,Local,2026-12-09,1500.0,6000.0,4297.0,False,False,4500.0,True,True
+Maharashtra,Pune,Pune(Khadiki),Spinach,Other,Local,2026-12-09,3.0,5.0,4.0,True,True,2.0,False,True
+Maharashtra,Satara,APMC Vaduj,Coriander(Leaves),Other,Local,2026-12-09,2.0,5.0,4.0,True,True,3.0,False,True
+Maharashtra,Solapur,APMC Solapur,Methi(Leaves),Other,Local,2026-12-09,300.0,1000.0,600.0,False,False,700.0,True,True
+Maharashtra,Solapur,APMC Solapur,Tomato,Other,Local,2026-12-09,200.0,1200.0,800.0,False,False,1000.0,True,True
+Maharashtra,Solapur,APMC Solapur,Guava,Other,Local,2026-12-09,1000.0,6000.0,3000.0,False,False,5000.0,True,True
+Maharashtra,Solapur,APMC Mangal Wedha,Brinjal,Other,Local,2026-12-09,700.0,7500.0,4400.0,False,False,6800.0,True,True
+NCT of Delhi,Delhi,"Flower Market,Gazipur APMC",Jarbara,Jerbara,FAQ,2026-12-09,20.0,40.0,30.0,True,True,20.0,False,True
+NCT of Delhi,Delhi,APMC Azadpur,Guava,Guava,Grade A,2026-12-09,1667.0,9000.0,5181.0,False,False,7333.0,True,True
+NCT of Delhi,Delhi,APMC Azadpur,Apple,American,Grade A,2026-12-09,2500.0,10000.0,5313.0,False,False,7500.0,True,True
+Madhya Pradesh,Narmadapuram,Narmadapuram (F&V) APMC,Pumpkin,Pumpkin,FAQ,2026-12-09,600.0,1380.0,670.0,False,False,780.0,True,True
+Haryana,Panipat,Panipat APMC,Apple,Other,Local,2026-12-09,2500.0,13000.0,8000.0,False,False,10500.0,True,True
+Punjab,Jalandhar,Jalandhar City(Jalandhar) APMC,Apple,Other,Medium,2026-12-09,2300.0,8800.0,5200.0,False,False,6500.0,True,True
+Punjab,Jalandhar,Jalandhar City(Jalandhar) APMC,Mango,Other,Medium,2026-12-09,3200.0,9500.0,4500.0,False,False,6300.0,True,True
+Madhya Pradesh,Dhar,Badnawar APMC,Garlic,Garlic,FAQ,2026-12-09,3451.0,15000.0,5000.0,False,False,11549.0,True,True
+Haryana,Faridabad,"New Grain Market , Faridabad APMC",Potato,Other,Local,2026-12-09,300.0,1400.0,850.0,False,False,1100.0,True,True
+Andhra Pradesh,Kurnool,Kurnool APMC,Dry Chillies,Local,FAQ,2026-12-09,8069.0,28099.0,19239.0,False,False,20030.0,True,True
+Andaman and Nicobar,North and Middle Andaman,Diglipur Vegetable Market (Subhashgram),Coconut,Coconut,FAQ,2026-12-09,20.0,40.0,30.0,True,True,20.0,False,True
+Andaman and Nicobar,North and Middle Andaman,Diglipur Vegetable Market (Subhashgram),Lemon,Other,FAQ,2026-12-09,2.0,5.0,3.0,True,True,3.0,False,True
+Andaman and Nicobar,North and Middle Andaman,Diglipur Vegetable Market (Subhashgram),Tender Coconut,Tender Coconut,Medium,2026-12-09,25.0,50.0,35.0,True,True,25.0,False,True
+Goa,North Goa,Mapusa APMC,Papaya,Papaya,Medium,2026-12-09,10.0,25.0,15.0,True,True,15.0,False,True
+Madhya Pradesh,Khandwa,Khandwa(F&V) APMC,Capsicum,Capsicum,FAQ,2026-12-09,1000.0,3000.0,1800.0,False,False,2000.0,True,True
+Gujarat,Bhavnagar,Mahuva(Station Road) APMC,Green Gram(Moong)(Whole),Hybrid,FAQ,2026-12-09,3200.0,14000.0,8600.0,False,False,10800.0,True,True
+Telangana,Hyderabad,RYTHU BAZAR ERRAGADDA,Wild Cucumber,Wild Cucumber,Grade A,2026-12-09,18.0,18.0,18.0,True,True,0.0,False,True
+Telangana,Hyderabad,RYTHU BAZAR ERRAGADDA,Ridgeguard(Tori),Ridgeguard(Tori),Grade A,2026-12-09,45.0,45.0,45.0,True,True,0.0,False,True
+Madhya Pradesh,Neemuch,Neemuch APMC,Garlic,Garlic,FAQ,2026-12-09,3140.0,19500.0,9400.0,False,False,16360.0,True,True
+Madhya Pradesh,Neemuch,Neemuch APMC,Quinoa,Quinoa,FAQ,2026-12-09,4700.0,12000.0,5800.0,False,False,7300.0,True,True
+Madhya Pradesh,Sehore,Ashta APMC,Wheat,Wheat,FAQ,2026-12-09,2585.0,5670.0,3041.0,False,False,3085.0,True,True
+Madhya Pradesh,Mandsaur,Mandsaur APMC,Garlic,Garlic,FAQ,2026-12-09,3900.0,14800.0,4400.0,False,False,10900.0,True,True
+Maharashtra,Ahilyanagar,APMC Rahata,Spinach,Other,Local,2026-12-09,5.0,5.0,5.0,True,True,0.0,False,True
+Madhya Pradesh,Dhar,Kukshi APMC,Cotton,Without Ginned Cotton,FAQ,2026-12-09,86.0,9350.0,9000.0,True,False,9264.0,True,True
+Madhya Pradesh,Sagar,Khurai APMC,Wheat,Wheat,FAQ,2026-12-09,2200.0,5011.0,2600.0,False,False,2811.0,True,True
+Madhya Pradesh,Rajgarh,Biaora APMC,Garlic,Garlic,FAQ,2026-12-09,2000.0,18000.0,14000.0,False,False,16000.0,True,True
+Madhya Pradesh,Mandsaur,Daloda APMC,Garlic,Garlic,FAQ,2026-12-09,4201.0,20701.0,12000.0,False,False,16500.0,True,True
+Telangana,Ranga Reddy,Gaddiannaram APMC,Grapes,Green,Medium,2026-12-09,3125.0,8437.5,4687.5,False,False,5312.5,True,True
+Telangana,Ranga Reddy,Gaddiannaram APMC,Water Melon,Water Melon,Medium,2026-12-09,300.0,900.0,400.0,False,False,600.0,True,True
+Punjab,Tarntaran,Patti APMC,Cabbage,Other,Local,2026-12-09,8.5,8.5,8.5,True,True,0.0,False,True
+Punjab,Tarntaran,Patti APMC,Cucumbar(Kheera),Cucumbar,Local,2026-12-09,0.01,0.01,0.01,True,True,0.0,False,True
+Punjab,Tarntaran,Patti APMC,Garlic,Other,Local,2026-12-09,1.0,1.0,1.0,True,True,0.0,False,True
+Punjab,Tarntaran,Patti APMC,Pea Pod/Pea Cod/हरी मटर,Other,Local,2026-12-09,70.2,70.2,70.2,True,True,0.0,False,True
+Punjab,Tarntaran,Patti APMC,Spinach,Other,Local,2026-12-09,2.1,2.1,2.1,True,True,0.0,False,True
+Telangana,Hyderabad,Gudimalkapur APMC,Potato,Potato,Grade B,2026-12-09,600.0,2000.0,1000.0,False,False,1400.0,True,True
+Telangana,Hyderabad,Gudimalkapur APMC,Capsicum,Capsicum,Grade B,2026-12-09,1000.0,3500.0,2000.0,False,False,2500.0,True,True
+Haryana,Hissar,Hansi APMC,Potato,Other,FAQ,2026-12-09,1000.0,3500.0,1500.0,False,False,2500.0,True,True
+Madhya Pradesh,Rajgarh,Jeerapur (F&V) APMC,Potato,Desi,Medium,2026-12-09,4.0,4.0,4.0,True,True,0.0,False,True
+Rajasthan,Jaipur,Jaipur (F&V) APMC,Apple,Other,Medium,2026-12-09,5000.0,18000.0,11500.0,False,False,13000.0,True,True
+Rajasthan,Jaipur,Jaipur (F&V) APMC,Potato,Other,FAQ,2026-12-09,200.0,1100.0,650.0,False,False,900.0,True,True
+Karnataka,Kalaburagi,Kalaburagi APMC,Onion,Onion,Local,2026-12-09,500.0,4000.0,2250.0,False,False,3500.0,True,True
+Maharashtra,Dharashiv,APMC Dharashiv,Beans,Other,Local,2026-12-09,1500.0,6500.0,4000.0,False,False,5000.0,True,True
+Maharashtra,Mumbai,APMC Mumbai,Soanf,Other,Local,2026-12-09,1400.0,37500.0,25750.0,False,False,36100.0,True,True
+Madhya Pradesh,Ratlam,Jaora APMC,Garlic,Garlic,FAQ,2026-12-09,2800.0,29500.0,7000.0,False,False,26700.0,True,True
+Madhya Pradesh,Ratlam,Ratlam APMC,Garlic,Garlic,FAQ,2026-12-09,2201.0,17001.0,6000.0,False,False,14800.0,True,True
+Maharashtra,Nashik,APMC Yeola,Onion,Red,Local,2026-12-09,350.0,2791.0,2400.0,False,False,2441.0,True,True
+Gujarat,Dahod,Dahod(Veg. Market) APMC,Tomato,Tomato,Local,2026-12-09,200.0,1000.0,700.0,False,False,800.0,True,True
+Maharashtra,Nashik,APMC Nasik,Pomegranate,Other,Local,2026-12-09,250.0,12000.0,7000.0,False,False,11750.0,True,True
+Gujarat,Mehsana,Mehsana(Mehsana Veg) APMC,Guava,Guava,Local,2026-12-09,500.0,4000.0,2750.0,False,False,3500.0,True,True
+Gujarat,Jamnagar,Jamnagar APMC,Onion,Other,Local,2026-12-09,450.0,3875.0,1875.0,False,False,3425.0,True,True
+Gujarat,Rajkot,Dhoraji APMC,Onion,Nasik,Non-FAQ,2026-12-09,400.0,2380.0,1730.0,False,False,1980.0,True,True
+Gujarat,Rajkot,Gondal(Veg.market Gondal) APMC,Ber(Zizyphus/Borehannu),Ber(Zizyphus),Local,2026-12-09,1000.0,5000.0,3000.0,False,False,4000.0,True,True
+Gujarat,Rajkot,Gondal(Veg.market Gondal) APMC,Cabbage,Cabbage,Local,2026-12-09,200.0,700.0,450.0,False,False,500.0,True,True
+Gujarat,Surat,Surat APMC,Little gourd(Kundru),Other,FAQ,2026-12-09,2000.0,6500.0,4250.0,False,False,4500.0,True,True
+Gujarat,Surat,Surat APMC,Onion,Other,FAQ,2026-12-09,1200.0,4100.0,2650.0,False,False,2900.0,True,True
+Maharashtra,Pune,APMC Pune,Beetroot,Other,Local,2026-12-09,600.0,2000.0,1300.0,False,False,1400.0,True,True
+Maharashtra,Pune,APMC Pune,Drumstick,Other,Local,2026-12-09,1000.0,5000.0,2000.0,False,False,4000.0,True,True
+Maharashtra,Nagpur,APMC Hingna,Brinjal,Other,Local,2026-12-09,750.0,3500.0,2147.0,False,False,2750.0,True,True
+Maharashtra,Solapur,APMC Solapur,Ridgeguard(Tori),Other,Local,2026-12-09,1000.0,4000.0,2500.0,False,False,3000.0,True,True
+Maharashtra,Solapur,APMC Solapur,Bhindi(Ladies Finger),Other,Local,2026-12-09,2000.0,8000.0,4500.0,False,False,6000.0,True,True
+Maharashtra,Solapur,APMC Solapur,Carrot,Other,Local,2026-12-09,500.0,4000.0,2000.0,False,False,3500.0,True,True
+Maharashtra,Solapur,APMC Sangola,Pomegranate,Other,Local,2026-12-09,3500.0,18500.0,11000.0,False,False,15000.0,True,True
+Maharashtra,Solapur,APMC Mangal Wedha,Onion,Local,Local,2026-12-09,500.0,5500.0,3400.0,False,False,5000.0,True,True
+Maharashtra,Solapur,APMC Akluj,Onion,Red,Local,2026-12-09,1000.0,4200.0,3000.0,False,False,3200.0,True,True
+Maharashtra,Solapur,APMC Akluj,Methi(Leaves),Other,Local,2026-12-09,5.0,7.0,6.0,True,True,2.0,False,True
+Maharashtra,Ahilyanagar,"Shree Sairaj Krushi Market, Dist Ahilyanagar",Onion,Red,Local,2026-12-09,1000.0,3600.0,2300.0,False,False,2600.0,True,True
+Karnataka,Vijayapura,Vijayapura APMC,Dry Grapes,Dry Grapes,Local,2026-12-09,8000.0,31300.0,14500.0,False,False,23300.0,True,True
+NCT of Delhi,Delhi,"Flower Market,Gazipur APMC",Anthorium,Anthorium,FAQ,2026-12-09,50.0,70.0,60.0,True,True,20.0,False,True
+NCT of Delhi,Delhi,APMC Azadpur,Chikoos(Sapota),Sapota,Grade A,2026-12-09,2000.0,6500.0,3500.0,False,False,4500.0,True,True
+NCT of Delhi,Delhi,APMC Azadpur,Pineapple,Pine Apple,Grade A,2026-12-09,2000.0,7000.0,4250.0,False,False,5000.0,True,True
+NCT of Delhi,Delhi,APMC Azadpur,Potato,Potato,FAQ,2026-12-09,100.0,1800.0,914.0,False,False,1700.0,True,True
+NCT of Delhi,Delhi,APMC Azadpur,Cabbage,Cabbage,FAQ,2026-12-09,400.0,1400.0,900.0,False,False,1000.0,True,True
+NCT of Delhi,Delhi,APMC Azadpur,Onion,Onion,FAQ,2026-12-09,750.0,6250.0,3063.0,False,False,5500.0,True,True
+Madhya Pradesh,Narmadapuram,Narmadapuram (F&V) APMC,Potato,Potato,FAQ,2026-12-09,460.0,1090.0,610.0,False,False,630.0,True,True
+Madhya Pradesh,Narmadapuram,Narmadapuram (F&V) APMC,Tomato,Tomato,FAQ,2026-12-09,370.0,1850.0,1415.0,False,False,1480.0,True,True
+Maharashtra,Pune,Pune(Pimpri),Coriander(Leaves),Other,Local,2026-12-09,6.0,8.0,7.0,True,True,2.0,False,True
+Haryana,Panipat,Panipat APMC,Onion,Onion,Local,2026-12-09,1000.0,3000.0,1800.0,False,False,2000.0,True,True
+Andhra Pradesh,Sri Sathya Sai,Hindupur APMC,Dry Chillies,1st Sort,FAQ,2026-12-09,7000.0,30000.0,22000.0,False,False,23000.0,True,True
+Madhya Pradesh,Shajapur,Shujalpur APMC,Garlic,Desi,FAQ,2026-12-09,1500.0,15300.0,12700.0,False,False,13800.0,True,True
+Madhya Pradesh,Guna,Guna APMC,Coriander(Leaves),Coriander,FAQ,2026-12-09,3800.0,13700.0,9000.0,False,False,9900.0,True,True
+Madhya Pradesh,Seoni,Seoni APMC,Maize,Local,Non-FAQ,2026-12-09,26.2,2995.0,2850.0,True,False,2968.8,True,True
+Madhya Pradesh,Bhopal,Bhopal(F&V) APMC,Potato,Other,Local,2026-12-09,400.0,2000.0,1000.0,False,False,1600.0,True,True
+Andaman and Nicobar,North and Middle Andaman,Diglipur Vegetable Market (Subhashgram),Raddish,Other,FAQ,2026-12-09,20.0,50.0,30.0,True,True,30.0,False,True
+Madhya Pradesh,Ujjain,Ujjain(F&V) APMC,Bhindi(Ladies Finger),Bhindi,Medium,2026-12-09,600.0,2170.0,1410.0,False,False,1570.0,True,True
+Madhya Pradesh,Ujjain,Ujjain(F&V) APMC,Sponge gourd,Sponge gourd,Medium,2026-12-09,520.0,2350.0,1440.0,False,False,1830.0,True,True
+Madhya Pradesh,Ujjain,Ujjain(F&V) APMC,Tomato,Deshi,Medium,2026-12-09,420.0,2200.0,810.0,False,False,1780.0,True,True
+Madhya Pradesh,Ujjain,Ujjain(F&V) APMC,Brinjal,Brinjal,Medium,2026-12-09,410.0,2200.0,1150.0,False,False,1790.0,True,True
+Madhya Pradesh,Ujjain,Ujjain(F&V) APMC,Bottle gourd,Bottle Gourd,Medium,2026-12-09,430.0,2140.0,1150.0,False,False,1710.0,True,True
+Gujarat,Bharuch,Bharuch APMC,Capsicum,Other,Local,2026-12-09,200.0,3000.0,2500.0,False,False,2800.0,True,True
+Punjab,Ludhiana,Doraha APMC,Potato,Desi,Local,2026-12-09,200.0,1000.0,650.0,False,False,800.0,True,True
+Telangana,Hyderabad,RYTHU BAZAR ERRAGADDA,Tinda,Tinda,Grade A,2026-12-09,35.0,35.0,35.0,True,True,0.0,False,True
+Gujarat,Rajkot,Rajkot(Veg.Sub Yard) APMC,Onion,Onion,FAQ,2026-12-09,575.0,2350.0,1650.0,False,False,1775.0,True,True
+Madhya Pradesh,Bhopal,Bhopal APMC,Garlic,Garlic,FAQ,2026-12-09,2500.0,17800.0,12000.0,False,False,15300.0,True,True
+Madhya Pradesh,Agar Malwa,Soyatkalan APMC,Onion,Onion,FAQ,2026-12-09,630.0,2510.0,1750.0,False,False,1880.0,True,True
+Madhya Pradesh,Mandsaur,Daloda APMC,Garlic,Garlic,Non-FAQ,2026-12-09,3800.0,19000.0,11500.0,False,False,15200.0,True,True
+Telangana,Ranga Reddy,Gaddiannaram APMC,Ber(Zizyphus/Borehannu),Ber(Zizyphus),Medium,2026-12-09,2000.0,6000.0,3000.0,False,False,4000.0,True,True
+Telangana,Ranga Reddy,Gaddiannaram APMC,Kiwi Fruit,Kiwi,Grade B,2026-12-09,10000.0,26000.0,14000.0,False,False,16000.0,True,True
+Telangana,Ranga Reddy,Gaddiannaram APMC,Orange,Nagpuri,Medium,2026-12-09,694.45,6944.5,2222.24,False,False,6250.05,True,True
+Telangana,Ranga Reddy,Gaddiannaram APMC,Pear(Marasebu),Other,Medium,2026-12-09,6666.667,18666.6676,10000.0005,False,False,12000.0006,True,True
+Telangana,Hyderabad,Gudimalkapur APMC,Onion,Onion,Grade B,2026-12-09,1000.0,4500.0,2000.0,False,False,3500.0,True,True
+Telangana,Hyderabad,Gudimalkapur APMC,Carrot,Carrot,Grade B,2026-12-09,500.0,2500.0,1400.0,False,False,2000.0,True,True
+Madhya Pradesh,Shajapur,Shajapur(F&V) APMC,Onion,Other,Grade A,2026-12-09,100.0,2700.0,1400.0,False,False,2600.0,True,True
+Madhya Pradesh,Shajapur,Shajapur(F&V) APMC,Garlic,Garlic,Grade Range-1,2026-12-09,1300.0,14500.0,6500.0,False,False,13200.0,True,True
+Maharashtra,Ahilyanagar,"Prasanna Krushi Market, Tal Parnet, Dist Ahilyanagar",Onion,Red,Local,2026-12-09,1000.0,3850.0,2425.0,False,False,2850.0,True,True
+Madhya Pradesh,Ujjain,Ujjain APMC,Garlic,Garlic,FAQ,2026-12-09,1000.0,19010.0,5500.0,False,False,18010.0,True,True
+Karnataka,Bengaluru,Binny Mill (FF&V) Bengaluru APMC,Banana,Elakki Bale,Local,2026-12-09,1000.0,8300.0,4650.0,False,False,7300.0,True,True
+Karnataka,Bengaluru,Binny Mill (FF&V) Bengaluru APMC,Banana,Pachha Bale,Local,2026-12-09,600.0,2200.0,1400.0,False,False,1600.0,True,True
+Karnataka,Bengaluru,Binny Mill (FF&V) Bengaluru APMC,Banana,Nendra Bale,Local,2026-12-09,1000.0,4000.0,2500.0,False,False,3000.0,True,True
+Maharashtra,Kolhapur,APMC Kolhapur,Onion,Other,Local,2026-12-09,1000.0,4600.0,2900.0,False,False,3600.0,True,True
+Maharashtra,Kolhapur,APMC Kolhapur,Brinjal,Other,Local,2026-12-09,1000.0,4000.0,2500.0,False,False,3000.0,True,True
+Madhya Pradesh,Sagar,Bina APMC,Wheat,Wheat,FAQ,2026-12-09,2487.0,5200.0,2600.0,False,False,2713.0,True,True
+Maharashtra,Nashik,APMC Pimpalgaon Baswant,Onion,Pole,Local,2026-12-09,700.0,3411.0,2400.0,False,False,2711.0,True,True
+Gujarat,Surat,Surat APMC,Tomato,Other,FAQ,2026-12-09,400.0,1500.0,950.0,False,False,1100.0,True,True
+Gujarat,Surat,Surat APMC,Drumstick,Drumstick,FAQ,2026-12-09,1600.0,5750.0,3675.0,False,False,4150.0,True,True
+Telangana,Warangal,Warangal APMC,Turmeric,Finger,FAQ,2026-12-09,4079.0,10179.0,5500.0,False,False,6100.0,True,True
+Karnataka,Gadag,Laxmeshwar APMC,Jowar(Sorghum),Jowar ( White),Non-FAQ,2026-12-09,1525.0,5119.0,3025.0,False,False,3594.0,True,True
+Maharashtra,Pune,APMC Pune,Cucumbar(Kheera),Other,Local,2026-12-09,1000.0,4000.0,2500.0,False,False,3000.0,True,True
+Maharashtra,Pune,APMC Pune,Brinjal,Other,Local,2026-12-09,1000.0,4000.0,2500.0,False,False,3000.0,True,True
+Maharashtra,Nagpur,APMC Hingna,Cauliflower,Other,Local,2026-12-09,700.0,2500.0,1255.0,False,False,1800.0,True,True
+Maharashtra,Nagpur,APMC Hingna,Spinach,Other,Local,2026-12-09,1000.0,4000.0,1609.0,False,False,3000.0,True,True
+Maharashtra,Pune,Pune(Khadiki),Coriander(Leaves),Other,Local,2026-12-09,3.0,5.0,4.0,True,True,2.0,False,True
+Keralam,Ernakulam,Thrippunithura Market,Ginger(Green),Green Ginger,Medium,2026-12-09,9000.0,20000.0,10000.0,False,False,11000.0,True,True
+Haryana,Sirsa,Rania(Jiwan nagar) APMC,Onion,Other,Non-FAQ,2026-12-09,80.0,150.0,100.0,True,False,70.0,False,True
+Haryana,Sirsa,Rania(Jiwan nagar) APMC,Tomato,Deshi,Non-FAQ,2026-12-09,7.0,12.0,8.0,True,True,5.0,False,True
+Haryana,Sirsa,Rania APMC,Tomato,Tomato,Non-FAQ,2026-12-09,1.19,1.25,1.21,True,True,0.06000000000000005,False,True
+Haryana,Sirsa,Rania APMC,Potato,Potato,Non-FAQ,2026-12-09,0.11,0.14,0.12,True,True,0.030000000000000013,False,True
+Haryana,Sirsa,Rania APMC,Onion,Other,Non-FAQ,2026-12-09,0.11,0.15,0.12,True,True,0.039999999999999994,False,True
+Haryana,Karnal,"New Grain Market(main), Karnal APMC",Apple,Other,Grade A,2026-12-09,4000.0,14000.0,9000.0,False,False,10000.0,True,True
+Madhya Pradesh,Rajgarh,Jeerapur (F&V) APMC,Coriander(Leaves),Coriander,Medium,2026-12-09,20.0,20.0,20.0,True,True,0.0,False,True
+Rajasthan,Chittorgarh,Nimbahera APMC,Garlic,Other,FAQ,2026-12-09,4500.0,14700.0,9500.0,False,False,10200.0,True,True
+Rajasthan,Jaipur,Jaipur (F&V) APMC,Pomegranate,Other,Medium,2026-12-09,5000.0,16000.0,10500.0,False,False,11000.0,True,True
+Rajasthan,Jaipur,Jaipur (F&V) APMC,Custard Apple(Sharifa),Other,Medium,2026-12-09,1500.0,6000.0,3750.0,False,False,4500.0,True,True
+Rajasthan,Baran,Baran APMC,Garlic,Other,Local,2026-12-09,6150.0,20000.0,12150.0,False,False,13850.0,True,True
+Rajasthan,Jodhpur,Jodhpur (F&V) APMC,Bottle gourd,Other,Medium,2026-12-09,400.0,1300.0,800.0,False,False,900.0,True,True
+Maharashtra,Nashik,APMC Chandwad,Onion,Red,Local,2026-12-09,500.0,2720.0,2160.0,False,False,2220.0,True,True
+Maharashtra,Solapur,APMC Solapur,Chilly Capsicum,Other,Local,2026-12-09,1100.0,4000.0,2500.0,False,False,2900.0,True,True
+Maharashtra,Solapur,APMC Solapur,Pineapple,Other,Local,2026-12-09,1000.0,2800.0,1500.0,False,False,1800.0,True,True
+Maharashtra,Solapur,APMC Solapur,Chikoos(Sapota),Other,Local,2026-12-09,1000.0,4000.0,2500.0,False,False,3000.0,True,True
+Maharashtra,Solapur,APMC Solapur,Pomegranate,Other,Local,2026-12-09,1000.0,12500.0,4500.0,False,False,11500.0,True,True
+Assam,Kamrup,Fancy Bazaar APMC,Rice(Fine/Superfine/Grade A),Fine,FAQ,2026-12-09,3350.0,11080.0,7560.0,False,False,7730.0,True,True
+Rajasthan,Pratapgarh,Chhotisadri APMC,Garlic,Average,Local,2026-12-09,5900.0,18700.0,9600.0,False,False,12800.0,True,True
+NCT of Delhi,Delhi,"Flower Market,Gazipur APMC",Lotus,Other,FAQ,2026-12-09,10.0,20.0,15.0,True,True,10.0,False,True
+NCT of Delhi,Delhi,"Flower Market,Gazipur APMC",Tube Rose(Single),Tube Rose (Single),FAQ,2026-12-09,60.0,100.0,80.0,True,True,40.0,False,True
+NCT of Delhi,Delhi,APMC Azadpur,Kinnow,Kinnow,Grade A,2026-12-09,600.0,6000.0,3633.0,False,False,5400.0,True,True
+NCT of Delhi,Delhi,APMC Azadpur,Orange,Orange,Grade A,2026-12-09,1750.0,8000.0,4460.0,False,False,6250.0,True,True
+Madhya Pradesh,Narmadapuram,Narmadapuram (F&V) APMC,Green Chilli,Green Chilly,FAQ,2026-12-09,1610.0,3500.0,1770.0,False,False,1890.0,True,True
+Madhya Pradesh,Sehore,Sehore(F&V) APMC,Brinjal,Brinjal,Grade Range-1,2026-12-09,800.0,3000.0,1200.0,False,False,2200.0,True,True
+Madhya Pradesh,Ratlam,Sailana(F&V) APMC,Garlic,Garlic,Local,2026-12-09,3950.0,14400.0,7500.0,False,False,10450.0,True,True
+Telangana,Hyderabad,Bowenpally APMC,Brinjal,Round/Long,FAQ,2026-12-09,500.0,2500.0,1800.0,False,False,2000.0,True,True
+Telangana,Hyderabad,Bowenpally APMC,Carrot,Carrot,FAQ,2026-12-09,300.0,1600.0,1200.0,False,False,1300.0,True,True
+Telangana,Hyderabad,Bowenpally APMC,Knool Khol,Knool Khol,FAQ,2026-12-09,200.0,2000.0,1500.0,False,False,1800.0,True,True
+Punjab,Jalandhar,Jalandhar City(Jalandhar) APMC,Pomegranate,Pomogranate,Medium,2026-12-09,2000.0,9200.0,5200.0,False,False,7200.0,True,True
+Madhya Pradesh,Khargone,Bhikangaon APMC,Maize,Local,FAQ,2026-12-09,2000.0,8570.0,2800.0,False,False,6570.0,True,True
+Madhya Pradesh,Shajapur,Kalapipal APMC,Garlic,Garlic,FAQ,2026-12-09,3500.0,15000.0,5000.0,False,False,11500.0,True,True
+Gujarat,Gir Somnath,Talalagir APMC,Cabbage,Cabbage,FAQ,2026-12-09,50.0,180.0,100.0,True,False,130.0,True,True
+Karnataka,Dharwad,APMC Hubballi,Jowar(Sorghum),Jowar ( White),Local,2026-12-09,2210.0,7340.0,3308.0,False,False,5130.0,True,True
+Andhra Pradesh,Kurnool,Kurnool APMC,Onion,Local,FAQ,2026-12-09,811.0,3359.0,2505.0,False,False,2548.0,True,True
+Tamil Nadu,Villupuram,Villupuram(Uzhavar Sandhai ),Green Avare(W),Green Avare (W),Local,2026-12-09,4500.0,14000.0,9250.0,False,False,9500.0,True,True
+Himachal Pradesh,Solan,PMY Kather Solan,Garlic,Other,Grade Range-2,2026-12-09,8000.0,30000.0,17000.0,False,False,22000.0,True,True
+Goa,North Goa,Mapusa APMC,Pineapple,Pine Apple,Medium,2026-12-09,20.0,25.0,22.0,True,True,5.0,False,True
+Telangana,Nalgonda,Nakrekal APMC,Lime,Lime,Local,2026-12-09,500.0,4000.0,1500.0,False,False,3500.0,True,True
+Madhya Pradesh,Ujjain,Ujjain(F&V) APMC,Spinach,Spinach,Medium,2026-12-09,410.0,2140.0,820.0,False,False,1730.0,True,True
+Madhya Pradesh,Ujjain,Ujjain(F&V) APMC,Peas Wet,Peas Wet,Medium,2026-12-09,2250.0,6250.0,3930.0,False,False,4000.0,True,True
+Madhya Pradesh,Ujjain,Ujjain(F&V) APMC,Capsicum,Capsicum,Medium,2026-12-09,410.0,2410.0,1450.0,False,False,2000.0,True,True
+Maharashtra,Ahilyanagar,APMC Shrirampur,Methi(Leaves),Other,Local,2026-12-09,4.0,6.0,5.0,True,True,2.0,False,True
+Maharashtra,Chattrapati Sambhajinagar,APMC Chattrapati Sambhajinagar,Pomegranate,Other,Local,2026-12-09,500.0,14000.0,7250.0,False,False,13500.0,True,True
+Maharashtra,Dharashiv,APMC Dharashiv,Sweet Pumpkin,Other,Local,2026-12-09,300.0,2000.0,1150.0,False,False,1700.0,True,True
+Maharashtra,Dharashiv,APMC Dharashiv,Tomato,Other,Local,2026-12-09,250.0,1500.0,875.0,False,False,1250.0,True,True
+Maharashtra,Dharashiv,APMC Dharashiv,Brinjal,Other,Local,2026-12-09,600.0,4000.0,2300.0,False,False,3400.0,True,True
+Maharashtra,Dharashiv,APMC Dharashiv,Green Chilli,Other,Local,2026-12-09,1200.0,5000.0,3100.0,False,False,3800.0,True,True
+Maharashtra,Dhule,APMC Dhule,Chili Red,Other,Local,2026-12-09,10000.0,33000.0,18500.0,False,False,23000.0,True,True
+Maharashtra,Ahilyanagar,APMC Rahata,Pomegranate,Other,Local,2026-12-09,1000.0,12500.0,6750.0,False,False,11500.0,True,True
+Karnataka,Kolar,Mulbagal APMC,Tomato,Tomato,Local,2026-12-09,333.0,1533.0,800.0,False,False,1200.0,True,True
+Madhya Pradesh,Shajapur,Akodiya APMC,Garlic,Average,FAQ,2026-12-09,3500.0,12700.0,8500.0,False,False,9200.0,True,True
+Telangana,Ranga Reddy,Gaddiannaram APMC,Kinnow,Kinnow,Medium,2026-12-09,3125.0,13750.0,6250.0,False,False,10625.0,True,True
+Telangana,Ranga Reddy,Gaddiannaram APMC,Pomegranate,Pomogranate,Medium,2026-12-09,1000.0,16000.0,3000.0,False,False,15000.0,True,True
+Telangana,Ranga Reddy,Gaddiannaram APMC,Apple,Kasmir/Shimla - II,Medium,2026-12-09,3500.0,16000.0,7000.0,False,False,12500.0,True,True
+Punjab,Tarntaran,Patti APMC,Leafy Vegetable,Other,Local,2026-12-09,48.4,48.4,48.4,True,True,0.0,False,True
+Punjab,Tarntaran,Patti APMC,Potato,Potato,Local,2026-12-09,0.01,0.01,0.01,True,True,0.0,False,True
+Punjab,Tarntaran,Patti APMC,Tomato,Other,Local,2026-12-09,0.01,0.01,0.01,True,True,0.0,False,True
+Punjab,Tarntaran,Patti APMC,Turnip,Other,Local,2026-12-09,48.1,48.1,48.1,True,True,0.0,False,True
+Madhya Pradesh,Indore,Indore(F&V) APMC,Pomegranate,Pomogranate,Local,2026-12-09,4000.0,14000.0,9000.0,False,False,10000.0,True,True
+Maharashtra,Pune,Pune(Pimpri),Spinach,Other,Local,2026-12-09,6.0,9.0,8.0,True,True,3.0,False,True
+Maharashtra,Nashik,"Premium Krushi Utpanna Bazar, Nashik",Pomegranate,Other,Local,2026-12-09,500.0,15000.0,4810.0,False,False,14500.0,True,True
+Gujarat,Rajkot,Rajkot(Veg.Sub Yard) APMC,Potato,Potato,FAQ,2026-12-09,290.0,1315.0,800.0,False,False,1025.0,True,True
+Madhya Pradesh,Indore,Indore APMC,Garlic,Garlic,FAQ,2026-12-09,2000.0,32111.0,9500.0,False,False,30111.0,True,True
+Karnataka,Bengaluru,Bengaluru APMC,Garlic,Garlic,Medium,2026-12-09,8000.0,23000.0,13500.0,False,False,15000.0,True,True
+Karnataka,Bengaluru,Binny Mill (FF&V) Bengaluru APMC,Pomegranate,Pomogranate,Large,2026-12-09,1000.0,16000.0,14000.0,False,False,15000.0,True,True
+Madhya Pradesh,Bhopal,Bhopal APMC,Onion,Onion,FAQ,2026-12-09,700.0,3200.0,2300.0,False,False,2500.0,True,True
+Punjab,Jalandhar,Jalandhar City(Jalandhar) APMC,Tomato,Tomato,FAQ,2026-12-09,300.0,1200.0,700.0,False,False,900.0,True,True
+Punjab,Jalandhar,Jalandhar City(Jalandhar) APMC,Grapes,Other,Medium,2026-12-09,3000.0,10000.0,5200.0,False,False,7000.0,True,True
+Madhya Pradesh,Indore,Sanwer APMC,Wheat,Wheat,FAQ,2026-12-09,2600.0,7085.0,2836.0,False,False,4485.0,True,True
+Madhya Pradesh,Rajgarh,Narsinghgarh APMC,Onion,Onion,FAQ,2026-12-09,100.0,2410.0,1540.0,False,False,2310.0,True,True
+Madhya Pradesh,Mandsaur,Piplya APMC,Soyabean,Soyabeen,FAQ,2026-12-09,2780.0,7443.0,3600.0,False,False,4663.0,True,True
+Madhya Pradesh,Ratlam,Sailana APMC,Onion,Onion,FAQ,2026-12-09,300.0,2200.0,1301.0,False,False,1900.0,True,True
+Madhya Pradesh,Balaghat,Varaseoni APMC,Paddy(Common),Paddy,Non-FAQ,2026-12-09,1800.0,4000.0,1800.0,False,False,2200.0,True,True
+Gujarat,Dahod,Dahod(Veg. Market) APMC,Cauliflower,Cauliflower,Local,2026-12-09,200.0,1000.0,600.0,False,False,800.0,True,True
+Maharashtra,Nashik,APMC Nasik,Garlic,Other,Local,2026-12-09,5000.0,19000.0,12000.0,False,False,14000.0,True,True
+Gujarat,Mehsana,Mehsana(Mehsana Veg) APMC,Bhindi(Ladies Finger),Bhindi,Local,2026-12-09,1000.0,4500.0,3000.0,False,False,3500.0,True,True
+Gujarat,Mehsana,Mehsana(Mehsana Veg) APMC,Potato,Potato,Local,2026-12-09,200.0,1600.0,1000.0,False,False,1400.0,True,True
+Gujarat,Rajkot,Gondal(Veg.market Gondal) APMC,Brinjal,Brinjal,Local,2026-12-09,500.0,3000.0,1750.0,False,False,2500.0,True,True
+Gujarat,Rajkot,Gondal(Veg.market Gondal) APMC,Cauliflower,Cauliflower,Local,2026-12-09,250.0,2000.0,1125.0,False,False,1750.0,True,True
+Gujarat,Rajkot,Gondal(Veg.market Gondal) APMC,Cucumbar(Kheera),Cucumbar,Local,2026-12-09,1500.0,6000.0,3750.0,False,False,4500.0,True,True
+Karnataka,Bidar,Basava Kalayana APMC,Wheat,Mexican,FAQ,2026-12-09,1600.0,3500.0,1600.0,False,False,1900.0,True,True
+Karnataka,Kolar,Bangarpet APMC,Cabbage,Cabbage,Local,2026-12-09,400.0,1200.0,500.0,False,False,800.0,True,True
+Gujarat,Surat,Surat APMC,Pumpkin,Other,FAQ,2026-12-09,500.0,2500.0,1500.0,False,False,2000.0,True,True
+Gujarat,Surat,Surat APMC,Surat Beans(Papadi),Other,FAQ,2026-12-09,2500.0,8000.0,5250.0,False,False,5500.0,True,True
+Telangana,Warangal,Warangal APMC,Orange,Orange,Medium,2026-12-09,1000.0,6000.0,2700.0,False,False,5000.0,True,True
+Keralam,Malappuram,Angadippuram VFPCK Market,Banana,Nendra Bale,Local,2026-12-09,3900.0,42000.0,4100.0,False,False,38100.0,True,True
+Maharashtra,Pune,APMC Pune,Grapes,Other,Local,2026-12-09,4000.0,16000.0,10000.0,False,False,12000.0,True,True
+Maharashtra,Pune,APMC Pune,Apple,Other,Local,2026-12-09,4000.0,15000.0,9500.0,False,False,11000.0,True,True
+Maharashtra,Pune,APMC Pune,Raddish,Other,Local,2026-12-09,6.0,20.0,13.0,True,True,14.0,True,True
+Maharashtra,Nagpur,APMC Hingna,Tomato,Local,Local,2026-12-09,375.0,2000.0,1399.0,False,False,1625.0,True,True
+Madhya Pradesh,Bhopal,Bhopal(F&V) APMC,Orange,Other,Local,2026-12-09,1000.0,4000.0,2500.0,False,False,3000.0,True,True
+Madhya Pradesh,Ujjain,Ujjain(F&V) APMC,Methi(Leaves),Methi,Medium,2026-12-09,410.0,2350.0,1350.0,False,False,1940.0,True,True
+Madhya Pradesh,Ujjain,Ujjain(F&V) APMC,Coriander(Leaves),Coriander,Medium,2026-12-09,430.0,2070.0,1210.0,False,False,1640.0,True,True
+Gujarat,Bhavnagar,Mahuva(Station Road) APMC,Onion,Red,FAQ,2026-12-09,850.0,3200.0,2025.0,False,False,2350.0,True,True
+Maharashtra,Satara,APMC Patan,Coriander(Leaves),Other,Local,2026-12-09,9.0,12.0,11.0,True,True,3.0,False,True
+Maharashtra,Solapur,APMC Solapur,Brinjal,Other,Local,2026-12-09,1000.0,5000.0,2000.0,False,False,4000.0,True,True
+Maharashtra,Solapur,APMC Solapur,Seetapal,Other,Local,2026-12-09,1500.0,11000.0,4500.0,False,False,9500.0,True,True
+Maharashtra,Solapur,APMC Solapur,Onion,Red,Local,2026-12-09,200.0,5000.0,2700.0,False,False,4800.0,True,True
+Uttarakhand,Udhamsinghnagar,Rudrapur APMC,Potato,Kufri Giriraj,Medium,2026-12-09,500.0,1500.0,800.0,False,False,1000.0,True,True
+Maharashtra,Nashik,"Perfect Krishi Market Yard Pvt Ltd, Dist Nashik",Pomegranate,Other,Local,2026-12-09,1150.0,11450.0,7800.0,False,False,10300.0,True,True
+NCT of Delhi,Delhi,APMC Azadpur,Garlic,Garlic,FAQ,2026-12-09,6000.0,17000.0,10250.0,False,False,11000.0,True,True
+NCT of Delhi,Delhi,APMC Azadpur,Pomegranate,Pomogranate,Grade A,2026-12-09,1500.0,15000.0,7143.0,False,False,13500.0,True,True
+NCT of Delhi,Delhi,APMC Azadpur,Papaya,Papaya,Grade A,2026-12-09,750.0,2500.0,1500.0,False,False,1750.0,True,True
+NCT of Delhi,Delhi,APMC Azadpur,Karbuja(Musk Melon),Karbhuja,Grade A,2026-12-09,1429.0,5556.0,3373.0,False,False,4127.0,True,True
+NCT of Delhi,Delhi,APMC Azadpur,Brinjal,Brinjal,FAQ,2026-12-09,1000.0,2500.0,1483.0,False,False,1500.0,True,True
+NCT of Delhi,Delhi,APMC Azadpur,Tomato,Tomato,FAQ,2026-12-09,480.0,3000.0,1948.0,False,False,2520.0,True,True
+Madhya Pradesh,Narmadapuram,Narmadapuram (F&V) APMC,Onion,Onion,FAQ,2026-12-09,1560.0,4280.0,1790.0,False,False,2720.0,True,True
+Madhya Pradesh,Indore,Mhow (Ambedkar Nagar) (F&V) APMC,Cabbage,Cabbage,Grade B,2026-12-09,1000.0,2500.0,1300.0,False,False,1500.0,True,True
+Madhya Pradesh,Ratlam,Sailana(F&V) APMC,Onion,Local,Medium,2026-12-09,300.0,2200.0,1500.0,False,False,1900.0,True,True
+Keralam,Thirssur,Pananchery VFPCK Market,Banana,Palayamthodan,Grade A,2026-12-09,500.0,14000.0,1000.0,False,False,13500.0,True,True
+Maharashtra,Ahilyanagar,APMC Pathardi,Onion,Red,Local,2026-12-09,500.0,4000.0,2300.0,False,False,3500.0,True,True
+Maharashtra,Ahilyanagar,APMC Shrirampur,Spinach,Other,Local,2026-12-09,4.0,6.0,4.0,True,True,2.0,False,True
+Maharashtra,Mumbai,APMC Mumbai,Mustard,Other,FAQ,2026-12-09,10000.0,115000.0,10750.0,False,False,105000.0,True,True
+Rajasthan,Jhalawar,Khanpur APMC,Garlic,Average,FAQ,2026-12-09,5450.0,17300.0,10250.0,False,False,11850.0,True,True
+Punjab,Tarntaran,Harike APMC,Raddish,Raddish,FAQ,2026-12-09,1.01,1.03,1.02,True,True,0.020000000000000018,False,True
+Madhya Pradesh,Indore,Indore(F&V) APMC,Apple,Apple,Local,2026-12-09,800.0,12000.0,7000.0,False,False,11200.0,True,True
+Maharashtra,Ahilyanagar,APMC Sangamner,Pomegranate,Other,Local,2026-12-09,1000.0,8000.0,4500.0,False,False,7000.0,True,True
+Maharashtra,Ahilyanagar,APMC Rahata,Methi(Leaves),Other,Local,2026-12-09,5.0,6.0,6.0,True,True,1.0,False,True
+Telangana,Ranga Reddy,Gaddiannaram APMC,Custard Apple(Sharifa),Custard Apple(Sharifa),Medium,2026-12-09,2000.0001,11333.3339,3333.3335,False,False,9333.3338,True,True
+Telangana,Ranga Reddy,Gaddiannaram APMC,Grapes,Black,Medium,2026-12-09,1250.0,5000.0,2500.0,False,False,3750.0,True,True
+Telangana,Ranga Reddy,Gaddiannaram APMC,Papaya,Papaya,Medium,2026-12-09,800.0,1800.0,900.0,False,False,1000.0,True,True
+Telangana,Ranga Reddy,Gaddiannaram APMC,Pineapple,Pine Apple,Medium,2026-12-09,480.0,4160.0,800.0,False,False,3680.0,True,True
+Telangana,Ranga Reddy,Gaddiannaram APMC,Apple,Other,Medium,2026-12-09,6666.667,18666.6676,10666.6672,False,False,12000.0006,True,True
+Punjab,Tarntaran,Patti APMC,Capsicum,Other,Local,2026-12-09,65.9,65.9,65.9,True,True,0.0,False,True
+Punjab,Tarntaran,Patti APMC,Methi(Leaves),Other,Local,2026-12-09,48.0,48.0,48.0,True,True,0.0,False,True
+Punjab,Tarntaran,Patti APMC,Raddish,Raddish,Local,2026-12-09,1.0,1.0,1.0,True,True,0.0,False,True
+Rajasthan,Jodhpur,Jodhpur (F&V) APMC,Tomato,Other,Medium,2026-12-09,500.0,1700.0,1000.0,False,False,1200.0,True,True
+Rajasthan,Jodhpur,Jodhpur (F&V) APMC,Bhindi(Ladies Finger),Other,Medium,2026-12-09,1000.0,3500.0,2000.0,False,False,2500.0,True,True
+Madhya Pradesh,Mandsaur,Sitamau APMC,Garlic,Garlic,FAQ,2026-12-09,1999.0,11000.0,6500.0,False,False,9001.0,True,True
+Madhya Pradesh,Rajgarh,Jeerapur (F&V) APMC,Bhindi(Ladies Finger),Bhindi,Medium,2026-12-09,4.0,4.0,4.0,True,True,0.0,False,True
+Madhya Pradesh,Rajgarh,Jeerapur (F&V) APMC,Brinjal,Brinjal,Medium,2026-12-09,4.0,4.0,4.0,True,True,0.0,False,True
+Madhya Pradesh,Rajgarh,Jeerapur (F&V) APMC,Cauliflower,Cauliflower,Medium,2026-12-09,4.0,4.0,4.0,True,True,0.0,False,True
+Madhya Pradesh,Rajgarh,Jeerapur (F&V) APMC,Tomato,Local,Medium,2026-12-09,5.0,5.0,5.0,True,True,0.0,False,True
+Karnataka,Kalaburagi,Kalaburagi APMC,Raddish,Raddish,Local,2026-12-09,20.0,30.0,25.0,True,True,10.0,False,True
+Karnataka,Shivamogga,Shimoga APMC,Beans,Beans (Whole),Local,2026-12-09,1000.0,6000.0,3500.0,False,False,5000.0,True,True
+Madhya Pradesh,Indore,Indore(F&V) APMC,Papaya,Papaya,Local,2026-12-09,800.0,2500.0,1400.0,False,False,1700.0,True,True
+Madhya Pradesh,Indore,Indore(F&V) APMC,Bhindi(Ladies Finger),Bhindi,Local,2026-12-09,600.0,2500.0,1600.0,False,False,1900.0,True,True
+Madhya Pradesh,Indore,Indore(F&V) APMC,Coriander(Leaves),Coriander,Local,2026-12-09,300.0,1000.0,600.0,False,False,700.0,True,True
+Maharashtra,Ahilyanagar,APMC Sangamner,Onion,Red,Local,2026-12-09,1000.0,3600.0,2300.0,False,False,2600.0,True,True
+Maharashtra,Ahilyanagar,APMC Sangamner,Tomato,Other,Local,2026-12-09,250.0,1250.0,750.0,False,False,1000.0,True,True
+Maharashtra,Beed,APMC Majalgaon,Bajra(Pearl Millet/Cumbu),Other,FAQ,2026-12-09,2951.0,7111.0,3200.0,False,False,4160.0,True,True
+Maharashtra,Chandrapur,Chandrapur(Ganjwad),Cabbage,Other,Local,2026-12-09,400.0,1000.0,500.0,False,False,600.0,True,True
+Maharashtra,Chattrapati Sambhajinagar,APMC Chattrapati Sambhajinagar,Mousambi(Sweet Lime),Other,Local,2026-12-09,700.0,5200.0,2950.0,False,False,4500.0,True,True
+Maharashtra,Dharashiv,APMC Dharashiv,Onion,Red,Local,2026-12-09,600.0,4000.0,2300.0,False,False,3400.0,True,True
+Maharashtra,Kolhapur,APMC Kolhapur,Apple,Other,Local,2026-12-09,4000.0,17500.0,6000.0,False,False,13500.0,True,True
+Madhya Pradesh,Rajgarh,Narsinghgarh APMC,Garlic,Garlic,FAQ,2026-12-09,2500.0,19800.0,9000.0,False,False,17300.0,True,True
+Madhya Pradesh,Mandsaur,Piplya APMC,Garlic,Garlic,FAQ,2026-12-09,2500.0,19952.0,4300.0,False,False,17452.0,True,True
+Madhya Pradesh,Sagar,Bina APMC,Green Peas,Pea,FAQ,2026-12-09,1500.0,4860.0,2700.0,False,False,3360.0,True,True
+Gujarat,Dahod,Dahod(Veg. Market) APMC,Coriander(Leaves),Coriander,Local,2026-12-09,1000.0,5000.0,3000.0,False,False,4000.0,True,True
+Gujarat,Mehsana,Mehsana(Mehsana Veg) APMC,Green Chilli,Green Chilly,Local,2026-12-09,450.0,3000.0,1900.0,False,False,2550.0,True,True
+Gujarat,Morbi,Morbi APMC,Onion,Onion,FAQ,2026-12-09,500.0,2600.0,1550.0,False,False,2100.0,True,True
+Gujarat,Rajkot,Gondal(Veg.market Gondal) APMC,Chikoos(Sapota),Sapota,Local,2026-12-09,2000.0,10000.0,6000.0,False,False,8000.0,True,True
+Gujarat,Rajkot,Gondal(Veg.market Gondal) APMC,Bhindi(Ladies Finger),Bhindi,Local,2026-12-09,1500.0,6000.0,3750.0,False,False,4500.0,True,True
+Gujarat,Rajkot,Gondal(Veg.market Gondal) APMC,Green Chilli,Green Chilly,Local,2026-12-09,1000.0,10000.0,5500.0,False,False,9000.0,True,True
+Gujarat,Rajkot,Gondal(Veg.market Gondal) APMC,Tomato,Tomato,Local,2026-12-09,500.0,2000.0,1250.0,False,False,1500.0,True,True
+Karnataka,Gadag,Gadag APMC,Jowar(Sorghum),Jowar ( White),FAQ,2026-12-09,2433.0,7921.0,3383.0,False,False,5488.0,True,True
+Gujarat,Surat,Surat APMC,Bhindi(Ladies Finger),Bhindi,FAQ,2026-12-09,1500.0,5000.0,3250.0,False,False,3500.0,True,True
+Maharashtra,Pune,APMC Pune,Pomegranate,Other,Local,2026-12-09,2000.0,11000.0,6500.0,False,False,9000.0,True,True
+Maharashtra,Pune,APMC Pune,Lime,Other,Local,2026-12-09,400.0,1600.0,1000.0,False,False,1200.0,True,True
+Maharashtra,Pune,APMC Pune,Potato,Local,Local,2026-12-09,500.0,2200.0,1350.0,False,False,1700.0,True,True
+Maharashtra,Pune,APMC Pune,Mint(Pudina),Other,Local,2026-12-09,3.0,8.0,5.0,True,True,5.0,False,True
+Maharashtra,Pune,APMC Pune,Rajgir,Other,Local,2026-12-09,5.0,7.0,6.0,True,True,2.0,False,True
+Karnataka,Davangere,Honnali APMC,Green Chilli,Green Chilly,Medium,2026-12-09,1500.0,4800.0,3150.0,False,False,3300.0,True,True
+Maharashtra,Solapur,APMC Solapur,Lime,Other,Local,2026-12-09,1000.0,4000.0,2500.0,False,False,3000.0,True,True
+Maharashtra,Solapur,APMC Solapur,Bitter gourd,Other,Local,2026-12-09,1500.0,5000.0,2500.0,False,False,3500.0,True,True
+Maharashtra,Solapur,"Laxmi-Sopan Agriculture Produce Marketing Co Ltd, Barshi, Dist Solapur",Onion,Other,Local,2026-12-09,400.0,4500.0,3200.0,False,False,4100.0,True,True
+Maharashtra,Solapur,"Perfect Krushi Market Yard, Tal Madha, Dist Solapur",Pomegranate,Other,Local,2026-12-09,1225.0,12400.0,8300.0,False,False,11175.0,True,True
+Haryana,Yamuna Nagar,Chhachrauli APMC,Indian Colza(Sarson),Indian Colza(Sarson),Local,2026-12-09,900.0,4000.0,1300.0,False,False,3100.0,True,True
+Telangana,Hyderabad,Bowenpally APMC,Brinjal,Round,FAQ,2026-12-09,500.0,2500.0,1800.0,False,False,2000.0,True,True
+Telangana,Hyderabad,Bowenpally APMC,Pumpkin,Pumpkin,FAQ,2026-12-09,200.0,1000.0,700.0,False,False,800.0,True,True
+Telangana,Hyderabad,Bowenpally APMC,Pumpkin,Other,FAQ,2026-12-09,200.0,1500.0,1000.0,False,False,1300.0,True,True
+Karnataka,Dharwad,APMC Hubballi,Onion,Local,Local,2026-12-09,500.0,5000.0,4300.0,False,False,4500.0,True,True
+Karnataka,Dharwad,APMC Hubballi,Dry Chillies,Kaddi,Local,2026-12-09,11601.0,63469.0,43905.0,False,False,51868.0,True,True
+Rajasthan,Pratapgarh,Pratapgarh APMC,Garlic,Other,FAQ,2026-12-09,5500.0,16850.0,10500.0,False,False,11350.0,True,True
+Madhya Pradesh,Bhopal,Bhopal(F&V) APMC,Apple,Other,Local,2026-12-09,3000.0,10000.0,6000.0,False,False,7000.0,True,True
+Madhya Pradesh,Bhopal,Bhopal(F&V) APMC,Garlic,Other,Local,2026-12-09,3400.0,17300.0,9300.0,False,False,13900.0,True,True
+Madhya Pradesh,Bhopal,Bhopal(F&V) APMC,Onion,Other,Local,2026-12-09,700.0,3400.0,2200.0,False,False,2700.0,True,True
+Madhya Pradesh,Bhopal,Bhopal(F&V) APMC,Pea Pod/Pea Cod/हरी मटर,Other,Local,2026-12-09,1000.0,4000.0,2000.0,False,False,3000.0,True,True
+West Bengal,Birbhum,Birbhum APMC,Potato,Potato,FAQ,2026-12-09,1000.0,11000.0,1080.0,False,False,10000.0,True,True
+Goa,North Goa,Mapusa APMC,Coconut,Other,FAQ,2026-12-09,30.0,50.0,40.0,True,True,20.0,False,True
+Madhya Pradesh,Khandwa,Khandwa(F&V) APMC,Potato,Potato,FAQ,2026-12-09,350.0,1000.0,467.0,False,False,650.0,True,True
+Madhya Pradesh,Khandwa,Khandwa(F&V) APMC,Pumpkin,Pumpkin,FAQ,2026-12-09,300.0,1200.0,550.0,False,False,900.0,True,True
+Madhya Pradesh,Ujjain,Ujjain(F&V) APMC,Bitter gourd,Bitter Gourd,Medium,2026-12-09,410.0,1760.0,840.0,False,False,1350.0,True,True
+Madhya Pradesh,Ujjain,Ujjain(F&V) APMC,Cauliflower,Cauliflower,Medium,2026-12-09,420.0,1270.0,820.0,False,False,850.0,True,True
+Madhya Pradesh,Ujjain,Ujjain(F&V) APMC,Ginger(Green),Green Ginger,Medium,2026-12-09,730.0,3020.0,1720.0,False,False,2290.0,True,True
+Madhya Pradesh,Shajapur,Shajapur(F&V) APMC,Potato,Other,Grade A,2026-12-09,200.0,1400.0,800.0,False,False,1200.0,True,True
+Karnataka,Bengaluru,Binny Mill (FF&V) Bengaluru APMC,Banana,Nauti Bale,Local,2026-12-09,700.0,2600.0,1650.0,False,False,1900.0,True,True
+Madhya Pradesh,Mandsaur,Mandsaur APMC,Garlic,Garlic,Non-FAQ,2026-12-09,1790.0,22600.0,11000.0,False,False,20810.0,True,True
+Madhya Pradesh,Narmadapuram,Banapura APMC,Black Gram(Urd Beans)(Whole),Urda/Urd,FAQ,2026-12-09,2000.0,8100.0,5000.0,False,False,6100.0,True,True
+Madhya Pradesh,Neemuch,Manasa APMC,Garlic,Garlic,FAQ,2026-12-09,2400.0,21000.0,8800.0,False,False,18600.0,True,True
+Madhya Pradesh,Ratlam,A lot APMC,Garlic,Garlic,FAQ,2026-12-09,3600.0,12060.0,4000.0,False,False,8460.0,True,True
+Madhya Pradesh,Shajapur,Agar APMC,Garlic,Garlic,FAQ,2026-12-09,1000.0,11021.0,5000.0,False,False,10021.0,True,True
+Madhya Pradesh,Agar Malwa,Soyatkalan APMC,Garlic,Garlic,FAQ,2026-12-09,3500.0,15600.0,8000.0,False,False,12100.0,True,True
+Telangana,Ranga Reddy,Gaddiannaram APMC,Guava,Guava,Medium,2026-12-09,1500.0,4500.0,2500.0,False,False,3000.0,True,True
+Telangana,Ranga Reddy,Gaddiannaram APMC,Karbuja(Musk Melon),Karbhuja,Medium,2026-12-09,500.0,1800.0,600.0,False,False,1300.0,True,True
+Telangana,Ranga Reddy,Gaddiannaram APMC,Mango,Totapuri,Medium,2026-12-09,1666.68,5277.82,2777.8,False,False,3611.1399999999994,True,True
+Punjab,Tarntaran,Patti APMC,Carrot,Other,Local,2026-12-09,1.12,1.12,1.12,True,True,0.0,False,True
+Punjab,Tarntaran,Patti APMC,Cauliflower,Other,Local,2026-12-09,1.3,1.3,1.3,True,True,0.0,False,True
+Punjab,Tarntaran,Patti APMC,Green Chilli,Other,Local,2026-12-09,0.01,0.01,0.01,True,True,0.0,False,True
+Punjab,Tarntaran,Patti APMC,Onion,Other,Non-FAQ,2026-12-09,0.01,0.01,0.01,True,True,0.0,False,True

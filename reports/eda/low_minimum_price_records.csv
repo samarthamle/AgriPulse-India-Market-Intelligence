@@ -1,0 +1,63 @@
+state,district,market,commodity,variety,grade,arrival_date,min_price,max_price,modal_price
+Haryana,Sirsa,Rania(Jiwan nagar) APMC,Potato,Other,Non-FAQ,2026-12-09,18.0,23.0,20.0
+Madhya Pradesh,Rajgarh,Jeerapur (F&V) APMC,Green Chilli,Green Chilly,Medium,2026-12-09,10.0,10.0,10.0
+Maharashtra,Pune,Pune(Khadiki),Spinach,Other,Local,2026-12-09,3.0,5.0,4.0
+Maharashtra,Satara,APMC Vaduj,Coriander(Leaves),Other,Local,2026-12-09,2.0,5.0,4.0
+NCT of Delhi,Delhi,"Flower Market,Gazipur APMC",Jarbara,Jerbara,FAQ,2026-12-09,20.0,40.0,30.0
+Andaman and Nicobar,North and Middle Andaman,Diglipur Vegetable Market (Subhashgram),Coconut,Coconut,FAQ,2026-12-09,20.0,40.0,30.0
+Andaman and Nicobar,North and Middle Andaman,Diglipur Vegetable Market (Subhashgram),Lemon,Other,FAQ,2026-12-09,2.0,5.0,3.0
+Andaman and Nicobar,North and Middle Andaman,Diglipur Vegetable Market (Subhashgram),Tender Coconut,Tender Coconut,Medium,2026-12-09,25.0,50.0,35.0
+Goa,North Goa,Mapusa APMC,Papaya,Papaya,Medium,2026-12-09,10.0,25.0,15.0
+Telangana,Hyderabad,RYTHU BAZAR ERRAGADDA,Wild Cucumber,Wild Cucumber,Grade A,2026-12-09,18.0,18.0,18.0
+Telangana,Hyderabad,RYTHU BAZAR ERRAGADDA,Ridgeguard(Tori),Ridgeguard(Tori),Grade A,2026-12-09,45.0,45.0,45.0
+Maharashtra,Ahilyanagar,APMC Rahata,Spinach,Other,Local,2026-12-09,5.0,5.0,5.0
+Madhya Pradesh,Dhar,Kukshi APMC,Cotton,Without Ginned Cotton,FAQ,2026-12-09,86.0,9350.0,9000.0
+Punjab,Tarntaran,Patti APMC,Cabbage,Other,Local,2026-12-09,8.5,8.5,8.5
+Punjab,Tarntaran,Patti APMC,Cucumbar(Kheera),Cucumbar,Local,2026-12-09,0.01,0.01,0.01
+Punjab,Tarntaran,Patti APMC,Garlic,Other,Local,2026-12-09,1.0,1.0,1.0
+Punjab,Tarntaran,Patti APMC,Pea Pod/Pea Cod/हरी मटर,Other,Local,2026-12-09,70.2,70.2,70.2
+Punjab,Tarntaran,Patti APMC,Spinach,Other,Local,2026-12-09,2.1,2.1,2.1
+Madhya Pradesh,Rajgarh,Jeerapur (F&V) APMC,Potato,Desi,Medium,2026-12-09,4.0,4.0,4.0
+Maharashtra,Solapur,APMC Akluj,Methi(Leaves),Other,Local,2026-12-09,5.0,7.0,6.0
+NCT of Delhi,Delhi,"Flower Market,Gazipur APMC",Anthorium,Anthorium,FAQ,2026-12-09,50.0,70.0,60.0
+Maharashtra,Pune,Pune(Pimpri),Coriander(Leaves),Other,Local,2026-12-09,6.0,8.0,7.0
+Madhya Pradesh,Seoni,Seoni APMC,Maize,Local,Non-FAQ,2026-12-09,26.2,2995.0,2850.0
+Andaman and Nicobar,North and Middle Andaman,Diglipur Vegetable Market (Subhashgram),Raddish,Other,FAQ,2026-12-09,20.0,50.0,30.0
+Telangana,Hyderabad,RYTHU BAZAR ERRAGADDA,Tinda,Tinda,Grade A,2026-12-09,35.0,35.0,35.0
+Maharashtra,Pune,Pune(Khadiki),Coriander(Leaves),Other,Local,2026-12-09,3.0,5.0,4.0
+Haryana,Sirsa,Rania(Jiwan nagar) APMC,Onion,Other,Non-FAQ,2026-12-09,80.0,150.0,100.0
+Haryana,Sirsa,Rania(Jiwan nagar) APMC,Tomato,Deshi,Non-FAQ,2026-12-09,7.0,12.0,8.0
+Haryana,Sirsa,Rania APMC,Tomato,Tomato,Non-FAQ,2026-12-09,1.19,1.25,1.21
+Haryana,Sirsa,Rania APMC,Potato,Potato,Non-FAQ,2026-12-09,0.11,0.14,0.12
+Haryana,Sirsa,Rania APMC,Onion,Other,Non-FAQ,2026-12-09,0.11,0.15,0.12
+Madhya Pradesh,Rajgarh,Jeerapur (F&V) APMC,Coriander(Leaves),Coriander,Medium,2026-12-09,20.0,20.0,20.0
+NCT of Delhi,Delhi,"Flower Market,Gazipur APMC",Lotus,Other,FAQ,2026-12-09,10.0,20.0,15.0
+NCT of Delhi,Delhi,"Flower Market,Gazipur APMC",Tube Rose(Single),Tube Rose (Single),FAQ,2026-12-09,60.0,100.0,80.0
+Gujarat,Gir Somnath,Talalagir APMC,Cabbage,Cabbage,FAQ,2026-12-09,50.0,180.0,100.0
+Goa,North Goa,Mapusa APMC,Pineapple,Pine Apple,Medium,2026-12-09,20.0,25.0,22.0
+Maharashtra,Ahilyanagar,APMC Shrirampur,Methi(Leaves),Other,Local,2026-12-09,4.0,6.0,5.0
+Punjab,Tarntaran,Patti APMC,Leafy Vegetable,Other,Local,2026-12-09,48.4,48.4,48.4
+Punjab,Tarntaran,Patti APMC,Potato,Potato,Local,2026-12-09,0.01,0.01,0.01
+Punjab,Tarntaran,Patti APMC,Tomato,Other,Local,2026-12-09,0.01,0.01,0.01
+Punjab,Tarntaran,Patti APMC,Turnip,Other,Local,2026-12-09,48.1,48.1,48.1
+Maharashtra,Pune,Pune(Pimpri),Spinach,Other,Local,2026-12-09,6.0,9.0,8.0
+Maharashtra,Pune,APMC Pune,Raddish,Other,Local,2026-12-09,6.0,20.0,13.0
+Maharashtra,Satara,APMC Patan,Coriander(Leaves),Other,Local,2026-12-09,9.0,12.0,11.0
+Maharashtra,Ahilyanagar,APMC Shrirampur,Spinach,Other,Local,2026-12-09,4.0,6.0,4.0
+Punjab,Tarntaran,Harike APMC,Raddish,Raddish,FAQ,2026-12-09,1.01,1.03,1.02
+Maharashtra,Ahilyanagar,APMC Rahata,Methi(Leaves),Other,Local,2026-12-09,5.0,6.0,6.0
+Punjab,Tarntaran,Patti APMC,Capsicum,Other,Local,2026-12-09,65.9,65.9,65.9
+Punjab,Tarntaran,Patti APMC,Methi(Leaves),Other,Local,2026-12-09,48.0,48.0,48.0
+Punjab,Tarntaran,Patti APMC,Raddish,Raddish,Local,2026-12-09,1.0,1.0,1.0
+Madhya Pradesh,Rajgarh,Jeerapur (F&V) APMC,Bhindi(Ladies Finger),Bhindi,Medium,2026-12-09,4.0,4.0,4.0
+Madhya Pradesh,Rajgarh,Jeerapur (F&V) APMC,Brinjal,Brinjal,Medium,2026-12-09,4.0,4.0,4.0
+Madhya Pradesh,Rajgarh,Jeerapur (F&V) APMC,Cauliflower,Cauliflower,Medium,2026-12-09,4.0,4.0,4.0
+Madhya Pradesh,Rajgarh,Jeerapur (F&V) APMC,Tomato,Local,Medium,2026-12-09,5.0,5.0,5.0
+Karnataka,Kalaburagi,Kalaburagi APMC,Raddish,Raddish,Local,2026-12-09,20.0,30.0,25.0
+Maharashtra,Pune,APMC Pune,Mint(Pudina),Other,Local,2026-12-09,3.0,8.0,5.0
+Maharashtra,Pune,APMC Pune,Rajgir,Other,Local,2026-12-09,5.0,7.0,6.0
+Goa,North Goa,Mapusa APMC,Coconut,Other,FAQ,2026-12-09,30.0,50.0,40.0
+Punjab,Tarntaran,Patti APMC,Carrot,Other,Local,2026-12-09,1.12,1.12,1.12
+Punjab,Tarntaran,Patti APMC,Cauliflower,Other,Local,2026-12-09,1.3,1.3,1.3
+Punjab,Tarntaran,Patti APMC,Green Chilli,Other,Local,2026-12-09,0.01,0.01,0.01
+Punjab,Tarntaran,Patti APMC,Onion,Other,Non-FAQ,2026-12-09,0.01,0.01,0.01
