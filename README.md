@@ -162,9 +162,10 @@ Created the `agripulse_db` database and imported 17,563 cleaned records.
 
 ## 📈 Power BI Dashboard
 
-Developed a three-page interactive Power BI dashboard.
+Developed a three-page interactive Power BI dashboard to analyze agricultural market prices across India.
 
 ### Page 1 – Executive Overview
+
 - Total records.
 - Total commodities.
 - Total states.
@@ -173,22 +174,29 @@ Developed a three-page interactive Power BI dashboard.
 - Top 10 commodities.
 - State-wise market coverage.
 
+![Executive Overview](screenshots/executive_overview.png)
+
 ### Page 2 – Commodity Intelligence
+
 - Commodity selection.
 - Average, minimum and maximum modal prices.
 - Commodity market summary.
 - Top market comparisons.
 - Commodity price range analysis.
 
+![Commodity Intelligence](screenshots/commodity_intelligence.png)
+
 ### Page 3 – Market Comparison
+
 - State filter.
 - Commodity filter.
 - Cheapest markets.
 - Most expensive markets.
 - Market-wise price comparison.
 
----
+![Market Comparison](screenshots/market_comparison.png)
 
+---
 ## ⚡ FastAPI Backend
 
 Developed REST API endpoints to retrieve agricultural market information from MySQL.
