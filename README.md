@@ -3,20 +3,33 @@
 
 **Turning Agricultural Market Data into Actionable Intelligence.**
 
-AgriPulse India is an end-to-end Data Analytics project designed to analyze agricultural commodity prices across Indian agricultural markets (mandis).
+AgriPulse India is an end-to-end Data Analytics project designed to analyze agricultural commodity prices across Indian agricultural markets (mandis). It combines Python-based data processing, statistical analysis, MySQL database management, advanced SQL analytics, Power BI dashboards, a FastAPI backend, and an interactive Streamlit application.
 
-The platform integrates Python, MySQL, SQL, FastAPI, Streamlit and Power BI to transform agricultural market data into meaningful business insights.
+The platform helps explore commodity prices, compare agricultural markets, identify price differences, and generate meaningful insights from market data.
+
+---
+
+## 🌐 Live Project Links
+
+| Component | Link |
+|---|---|
+| Streamlit Application | https://agripulse-india-market-intelligence-gbzfjfpngwhesvx7jfnfkr.streamlit.app/ |
+| FastAPI Backend | https://web-production-b4f6b67b.up.railway.app |
+| API Documentation (Swagger) | https://web-production-b4f6b67b.up.railway.app/docs |
+| GitHub Repository | https://github.com/samarthamle/AgriPulse-India-Market-Intelligence |
 
 ---
 
 ## 🎯 Project Objectives
 
 - Analyze agricultural commodity prices across Indian markets.
-- Compare commodity prices between states and markets.
-- Identify expensive and affordable markets.
-- Explore market-level price differences.
-- Perform statistical analysis and identify potential price anomalies.
-- Build interactive dashboards for data-driven decision-making.
+- Compare commodity prices across states, districts, and mandis.
+- Identify markets with relatively higher and lower commodity prices.
+- Analyze market-level price differences and price dispersion.
+- Perform data cleaning, exploratory data analysis, and statistical analysis.
+- Develop SQL-based business analytics using views, CTEs, and window functions.
+- Build interactive dashboards for market intelligence.
+- Provide analytical insights through a REST API and web application.
 
 ---
 
@@ -24,16 +37,21 @@ The platform integrates Python, MySQL, SQL, FastAPI, Streamlit and Power BI to t
 
 **Data Source:** AGMARKNET – Agricultural Marketing Information System
 
-The dataset contains agricultural market price information.
+The project uses agricultural market price data containing information about states, districts, markets, commodities, varieties, grades, and minimum, maximum, and modal prices.
 
-| Attribute | Value |
+### Dataset Overview
+
+| Metric | Value |
 |---|---:|
 | Total Records | 17,563 |
-| Total Commodities | 266 |
-| Total States | 29 |
-| Total Districts | 522 |
-| Total Markets | 1,813 |
-| Dataset Date | 09 December 2026 |
+| Total Columns | 10 |
+| States | 29 |
+| Districts | 522 |
+| Markets | 1,813 |
+| Commodities | 266 |
+| Data Date | 09 December 2026 |
+| Missing Values | 0 |
+| Duplicate Records | 0 |
 
 ### Dataset Columns
 
@@ -48,6 +66,16 @@ The dataset contains agricultural market price information.
 - Maximum Price
 - Modal Price
 
+### Data Quality and Limitations
+
+- Checked missing values and duplicate records.
+- Standardized column names and text fields.
+- Converted date and price columns into appropriate data types.
+- Investigated unusually low prices and flagged potential anomalies.
+- Retained flagged observations for further investigation instead of automatically deleting them.
+
+**Important dataset limitation:** The current dataset represents one day's market observations. It supports market and commodity comparisons but cannot establish historical price trends or seasonal patterns. State representation is also uneven, with Tamil Nadu contributing approximately 40.3% of the records. Prices across different commodities should not be compared directly without considering their respective units.
+
 ---
 
 ## 🛠️ Technology Stack
@@ -55,221 +83,242 @@ The dataset contains agricultural market price information.
 | Category | Technologies |
 |---|---|
 | Programming | Python |
-| Data Analysis | Pandas, NumPy |
-| Visualization | Matplotlib, Seaborn |
-| Statistics | SciPy, Statsmodels |
+| Data Manipulation | Pandas, NumPy |
+| Data Visualization | Matplotlib, Seaborn |
+| Statistical Analysis | Descriptive Statistics, Correlation, IQR |
 | Database | MySQL |
 | Query Language | SQL |
-| Backend | FastAPI |
-| API Testing | Swagger UI |
+| Advanced SQL | CTEs, Window Functions, Analytical Views |
+| Business Intelligence | Microsoft Power BI |
+| Backend | FastAPI, SQLAlchemy |
 | Frontend | Streamlit |
-| Business Intelligence | Power BI |
-| Database Connectivity | SQLAlchemy, PyMySQL |
+| API | REST API |
+| Deployment | Railway, Streamlit Community Cloud |
+| Version Control | Git, GitHub |
 
 ---
 
 ## 🏗️ Project Architecture
 
 ```text
-AGMARKNET DATA
-      |
-      v
-PYTHON DATA INGESTION
-      |
-      v
-DATA CLEANING & EDA
-      |
-      v
-STATISTICAL ANALYSIS
-      |
-      v
-MYSQL DATABASE
-      |
-      v
-SQL BUSINESS ANALYTICS
-      |
-      v
-FASTAPI BACKEND
-      |
-      v
-STREAMLIT APPLICATION
-      |
-      v
-POWER BI DASHBOARD
+                 AGMARKNET DATA SOURCE
+                           |
+                           v
+                  PYTHON DATA INGESTION
+                           |
+                           v
+               DATA CLEANING & PREPROCESSING
+                           |
+                           v
+             EXPLORATORY DATA ANALYSIS (EDA)
+                           |
+                           v
+                 STATISTICAL ANALYSIS
+                           |
+                           v
+                    MYSQL DATABASE
+                           |
+                           v
+               SQL BUSINESS ANALYTICS
+                           |
+                  -----------------
+                  |               |
+                  v               v
+             POWER BI         FASTAPI BACKEND
+             DASHBOARD             |
+                                   v
+                          STREAMLIT APPLICATION
+                                   |
+                                   v
+                         INTERACTIVE INSIGHTS
 ```
 
 ---
 
-## 🔍 Data Analytics Workflow
+## 🔄 Data Analytics Workflow
 
 ### 1. Data Inspection
-- Examined dataset structure.
-- Checked records and column information.
-- Analyzed unique states, commodities and markets.
+- Examined the raw AGMARKNET dataset.
+- Reviewed dataset dimensions, columns, and data types.
+- Checked the overall data distribution.
 
-### 2. Data Cleaning
+### 2. Data Quality Assessment
+- Checked missing values.
+- Identified duplicate records.
+- Validated date and price fields.
+- Investigated unusual price observations.
+
+### 3. Data Cleaning
 - Standardized column names.
-- Removed unnecessary whitespace.
+- Cleaned text fields.
 - Converted date columns.
-- Converted price columns into numeric formats.
-- Checked missing values and duplicate records.
-- Validated price relationships.
+- Converted price columns into numeric data types.
+- Exported the cleaned dataset.
 
-### 3. Exploratory Data Analysis
-- Commodity-wise market coverage.
-- State-wise market coverage.
-- Commodity price summaries.
-- Price distribution analysis.
+### 4. Exploratory Data Analysis
+- Analyzed commodity distribution.
+- Examined state and market representation.
+- Compared agricultural commodity prices.
+- Created visualizations to understand data patterns.
 
-### 4. Statistical Analysis
-- Descriptive statistics.
-- Standard deviation.
-- Coefficient of variation.
-- Pearson correlation.
-- Spearman correlation.
-- Potential price anomaly investigation.
-- IQR-based outlier detection.
+### 5. Anomaly Investigation
+- Investigated unusually low commodity prices.
+- Applied statistical techniques to identify potential anomalies.
+- Flagged unusual records for further investigation.
+- Retained original observations for analytical transparency.
+
+### 6. Statistical Analysis
+- Calculated descriptive statistics.
+- Analyzed commodity-level price distributions.
+- Compared state-level price patterns.
+- Examined price variation using the coefficient of variation.
+- Performed correlation analysis.
+
+### 7. Database and Business Analytics
+- Imported cleaned records into MySQL.
+- Created analytical SQL views.
+- Used CTEs and window functions.
+- Developed market and commodity comparison queries.
+
+### 8. Dashboard and Application Development
+- Built a three-page Power BI dashboard.
+- Developed REST API endpoints using FastAPI.
+- Created an interactive Streamlit application.
+- Connected the deployed API to the Railway MySQL database.
 
 ---
 
 ## 🗄️ MySQL Database & SQL Analytics
 
-Created the `agripulse_db` database and imported 17,563 cleaned records.
+**Database:** `agripulse_db` (local) / `railway` (deployed)
 
-### SQL Concepts Implemented
+**Main Table:** `agmarknet_prices`
 
-- SELECT, WHERE, GROUP BY and ORDER BY.
-- Aggregate functions.
-- Joins.
-- Common Table Expressions (CTEs).
-- Window functions.
-- RANK() and DENSE_RANK().
-- ROW_NUMBER().
-- Running averages.
-- IQR-based outlier detection.
-- Analytical SQL views.
+The database stores cleaned agricultural market price records and supports analytical queries for commodity, state, and market comparisons.
 
-### Analytical Views
+### Analytical SQL Views
 
-1. `vw_overall_market_kpis`
-2. `vw_commodity_market_analysis`
-3. `vw_state_market_analysis`
-4. `vw_market_price_comparison`
-5. `vw_commodity_top_market_ranking`
-6. `vw_market_comparison_detail`
+| View Name | Purpose |
+|---|---|
+| `vw_overall_market_kpis` | Overall market performance indicators |
+| `vw_commodity_market_analysis` | Commodity-level market analysis |
+| `vw_state_market_analysis` | State-level price analysis |
+| `vw_market_price_comparison` | Market price comparisons |
+| `vw_commodity_top_market_ranking` | Commodity-wise market rankings |
+| `vw_market_comparison_detail` | Detailed market and commodity comparisons |
+
+### SQL Concepts Applied
+
+- SELECT, WHERE, GROUP BY, ORDER BY
+- Aggregate Functions
+- JOIN Operations
+- Common Table Expressions (CTEs)
+- Window Functions
+- RANK() and DENSE_RANK()
+- ROW_NUMBER()
+- CASE Statements
+- Subqueries
+- Statistical calculations
+- Market ranking and price comparison
 
 ---
 
 ## 📈 Power BI Dashboard
 
-Developed a three-page interactive Power BI dashboard to analyze agricultural market prices across India.
+The Power BI dashboard provides an interactive view of agricultural market performance.
 
-### Page 1 – Executive Overview
+It contains three analytical pages.
 
-- Total records.
-- Total commodities.
-- Total states.
-- Total markets.
-- Average modal price.
-- Top 10 commodities.
-- State-wise market coverage.
+### 1. Executive Overview
+
+Provides a high-level summary of agricultural market data, including key performance indicators and overall market insights.
 
 ![Executive Overview](screenshots/executive_overview.png)
 
-### Page 2 – Commodity Intelligence
+### 2. Commodity Intelligence
 
-- Commodity selection.
-- Average, minimum and maximum modal prices.
-- Commodity market summary.
-- Top market comparisons.
-- Commodity price range analysis.
+Explores commodity-level information and supports analysis of commodity prices across agricultural markets.
 
 ![Commodity Intelligence](screenshots/commodity_intelligence.png)
 
-### Page 3 – Market Comparison
+### 3. Market Comparison
 
-- State filter.
-- Commodity filter.
-- Cheapest markets.
-- Most expensive markets.
-- Market-wise price comparison.
+Enables state and commodity-based market comparisons to explore differences in modal prices.
 
 ![Market Comparison](screenshots/market_comparison.png)
 
+**Dashboard File:** `powerbi/AgriPulse_India_Dashboard.pbix`
+
 ---
+
 ## ⚡ FastAPI Backend
 
-Developed REST API endpoints to retrieve agricultural market information from MySQL.
+The FastAPI backend provides REST API endpoints to retrieve agricultural market information and analytical results from the MySQL database.
 
-### Main API Endpoints
+### Deployed Backend
 
-| Endpoint | Description |
-|---|---|
-| `/` | API welcome message |
-| `/health` | Database connection health |
-| `/commodities` | Commodity summaries |
-| `/markets` | Market information |
-| `/prices` | Agricultural price records |
-| `/analytics/commodity-statistics` | Commodity statistics |
-| `/analytics/top-10-expensive-commodities` | Expensive commodities |
-| `/analytics/state-price-comparison` | State-wise price comparison |
-| `/analytics/top-10-markets` | Top market analysis |
+https://web-production-b4f6b67b.up.railway.app
 
 ### API Documentation
 
-FastAPI Swagger documentation is available at:
+https://web-production-b4f6b67b.up.railway.app/docs
 
-```text
-http://127.0.0.1:8000/docs
-```
+### Available API Endpoints
+
+| Endpoint | Description |
+|---|---|
+| `/` | API welcome endpoint |
+| `/health` | API health check |
+| `/commodities` | Retrieve commodity information |
+| `/markets` | Retrieve market information |
+| `/prices` | Retrieve agricultural price records |
+| `/analytics/commodity-statistics` | Commodity-level statistics |
+| `/analytics/top-10-expensive-commodities` | Top 10 expensive commodities |
+| `/analytics/state-price-comparison` | State-level price comparison |
+| `/analytics/top-10-markets` | Top 10 markets by average modal price |
+
+The deployed API is connected to the Railway MySQL database. The available GET endpoints have been tested successfully.
 
 ---
 
 ## 🌐 Streamlit Application
 
-Developed an interactive frontend connected to the FastAPI backend.
+AgriPulse India includes an interactive Streamlit application connected to the deployed FastAPI backend.
 
 ### Application Pages
 
-**1. Dashboard**
-- API connection status.
-- Market overview.
-- Commodity summary.
-- Expensive commodity analysis.
-- State-wise comparison.
+| Page | Description |
+|---|---|
+| Dashboard | Displays market overview and key analytical information |
+| Commodity Explorer | Explores commodity prices with interactive filters |
+| Market Analysis | Compares agricultural markets and state-level prices |
+| About Project | Explains project objectives, architecture, and technology stack |
 
-**2. Commodity Explorer**
-- Commodity dropdown.
-- State dropdown.
-- Average modal price.
-- Minimum and maximum prices.
-- Market-wise price chart.
+### Application Features
 
-**3. Market Analysis**
-- State-wise price comparison.
-- Top 10 states.
-- Market price comparison.
-- Top 10 markets.
+- Interactive dashboard interface.
+- Commodity and state filters.
+- Market price comparisons.
+- API connectivity.
+- Dynamic data retrieval.
+- Interactive charts and tables.
+- Responsive application layout.
 
-**4. About Project**
-- Project objectives.
-- Data source.
-- Technology stack.
-- Project architecture.
-- Dataset information.
+**Deployment:** Streamlit Community Cloud
 
 ---
 
-## 💡 Key Analytical Findings
+## 🔍 Key Analytical Findings
 
-- The dataset contains 17,563 agricultural market price records.
-- Tamil Nadu contributes approximately 40.3% of the records.
-- Tomato, Onion and Brinjal are among the most frequently recorded commodities.
-- Price distributions vary significantly across commodities.
-- Potato showed a higher coefficient of variation than Tomato and Onion among the three selected commodities.
-- Statistical outliers were identified for Tomato, Onion and Potato using the IQR method.
+- The dataset contains 17,563 agricultural market price observations across 29 states.
+- The dataset covers 266 commodities and 1,813 agricultural markets.
+- No missing values or duplicate records were identified during the initial data quality assessment.
+- Price distributions vary across commodities and markets.
+- Potential price anomalies were identified for further investigation without automatically removing records.
+- Commodity-specific comparisons provide more meaningful insights than comparing overall prices across different commodities.
+- The coefficient of variation helps examine relative price dispersion within comparable groups.
 
-**Note:** The dataset represents one reporting date. Price differences across markets should not be interpreted as historical price trends or temporal volatility. Commodity units and market coverage should also be considered when comparing prices.
+**Analytical consideration:** The dataset covers a single date. Therefore, the analysis focuses on market comparisons and price distribution rather than historical price forecasting or time-series trends.
 
 ---
 
@@ -285,10 +334,21 @@ AgriPulse-India-Market-Intelligence/
 │
 ├── data/
 │   ├── raw/
-│   ├── processed/
-│   └── external/
+│   │   └── agmarknet_mandi_prices.csv
+│   │
+│   └── processed/
+│       ├── agmarknet_cleaned.csv
+│       └── agmarknet_anomaly_flagged.csv
 │
 ├── notebooks/
+│   ├── 01_data_inspection.py
+│   ├── 02_data_quality_checks.py
+│   ├── 03_data_cleaning.py
+│   ├── 04_exploratory_data_analysis.py
+│   ├── 05_price_anomaly_investigation.py
+│   ├── 06_anomaly_flagging.py
+│   ├── 07_statistical_analysis.py
+│   └── 08_correlation_analysis.py
 │
 ├── powerbi/
 │   └── AgriPulse_India_Dashboard.pbix
@@ -297,107 +357,147 @@ AgriPulse-India-Market-Intelligence/
 │   ├── eda/
 │   └── statistics/
 │
+├── screenshots/
+│   ├── executive_overview.png
+│   ├── commodity_intelligence.png
+│   └── market_comparison.png
+│
 ├── sql/
+│   ├── 01_create_agripulse_database.sql
+│   ├── 02_create_agmarknet_table.sql
+│   ├── 03_business_analytics.sql
+│   └── 04_railway_business_analytics_views.sql
 │
 ├── src/
 │   └── database/
+│       ├── import_agmarknet_data.py
+│       ├── import_to_railway.py
+│       └── mysql_connection.py
 │
 ├── streamlit_app/
 │   └── app.py
 │
-├── tests/
-│
 ├── .gitignore
+├── Procfile
 ├── requirements.txt
 └── README.md
 ```
 
 ---
 
-## 🚀 How to Run the Project
+## 🚀 How to Run the Project Locally
 
-### Step 1 – Clone Repository
+### Prerequisites
+
+Install the following:
+
+- Python
+- MySQL Server
+- MySQL Workbench
+- Git
+- Power BI Desktop
+
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/samarthamle/AgriPulse-India-Market-Intelligence.git
 ```
 
-### Step 2 – Navigate to Project
+### 2. Navigate to the Project Folder
 
 ```bash
 cd AgriPulse-India-Market-Intelligence
 ```
 
-### Step 3 – Create Virtual Environment
+### 3. Create a Virtual Environment
 
 ```bash
 python -m venv venv
 ```
 
-### Step 4 – Activate Environment (Windows)
+### 4. Activate the Virtual Environment
+
+For Windows PowerShell:
 
 ```powershell
 .\venv\Scripts\Activate.ps1
 ```
 
-### Step 5 – Install Dependencies
+### 5. Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### Step 6 – Configure Environment Variables
+### 6. Configure the Database
 
-Create a `.env` file in the project root.
+- Start your MySQL Server.
+- Create the database using the SQL scripts in the `sql/` directory.
+- Configure the database connection environment variables required by the application.
+- Keep database credentials in your local `.env` file.
+- Never upload database passwords or other secrets to GitHub.
 
-```env
-DB_HOST=localhost
-DB_PORT=3306
-DB_USER=root
-DB_PASSWORD=your_mysql_password
-DB_NAME=agripulse_db
-```
+### 7. Start the FastAPI Backend
 
-Replace the example password with your local MySQL password.
-
-### Step 7 – Start FastAPI
+Open the first terminal:
 
 ```bash
 python -m uvicorn api.main:app --reload
 ```
 
-### Step 8 – Start Streamlit
+Local API:
 
-Open another terminal and run:
+```text
+http://127.0.0.1:8000
+```
+
+Swagger documentation:
+
+```text
+http://127.0.0.1:8000/docs
+```
+
+### 8. Start the Streamlit Application
+
+Open a second terminal:
 
 ```bash
 streamlit run streamlit_app/app.py
 ```
 
-### Step 9 – Open Application
+The application will open in your browser.
+
+### 9. Open the Power BI Dashboard
+
+Open:
 
 ```text
-http://localhost:8501
+powerbi/AgriPulse_India_Dashboard.pbix
 ```
+
+Configure the appropriate MySQL connection if required.
 
 ---
 
 ## 🔐 Security
 
 - Database credentials are stored in environment variables.
-- `.env` is excluded using `.gitignore`.
-- The virtual environment is excluded from version control.
+- `.env` is excluded from Git tracking through `.gitignore`.
+- Sensitive credentials are not committed to the GitHub repository.
+- The deployed backend uses environment variables for database connectivity.
 
 ---
 
-## 🌱 Future Enhancements
+## 🚀 Future Enhancements
 
-- Historical agricultural price analysis.
-- Weather and agricultural price relationship analysis.
-- Price forecasting using time-series models.
-- Automated data ingestion.
-- Data quality monitoring.
-- Scheduled dashboard refresh.
+- Integrate historical agricultural price datasets.
+- Automate daily AGMARKNET data ingestion.
+- Integrate weather information through the Open-Meteo API.
+- Explore relationships between weather conditions and commodity prices.
+- Develop commodity price forecasting models.
+- Implement automated data quality monitoring.
+- Add more analytical dashboards and market intelligence features.
+- Introduce automated testing and monitoring.
 
 ---
 
@@ -407,17 +507,15 @@ http://localhost:8501
 
 B.Tech – Data Science
 
-**Areas of Interest:**
-- Data Analytics
-- SQL & Database Management
-- Python
-- Business Intelligence
-- Data Engineering
+Interested in Data Analytics, Business Intelligence, SQL, Python, and Data Engineering.
+
+- GitHub: https://github.com/samarthamle
+- LinkedIn: https://www.linkedin.com/in/samarth-amale-744a7325a/
 
 ---
 
-### 🌾 AgriPulse India
+## ⭐ Project Vision
+
+AgriPulse India aims to transform agricultural market data into meaningful insights that make commodity price information easier to explore, compare, and understand.
 
 **Turning Agricultural Market Data into Actionable Intelligence.**
-```
-
