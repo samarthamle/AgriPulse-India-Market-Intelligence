@@ -8,16 +8,17 @@ import pandas as pd
 # 1. APPLICATION CONFIGURATION
 # =========================================
 
-try:
-    API_URL = st.secrets["API_URL"]
-except Exception:
-    API_URL = "http://127.0.0.1:8000"
-
 st.set_page_config(
     page_title="AgriPulse India",
     page_icon="🌾",
-    layout="wide"
+    layout="wide",
+    initial_sidebar_state="expanded"
 )
+
+try:
+    API_URL = st.secrets["API_URL"].rstrip("/")
+except Exception:
+    API_URL = "http://127.0.0.1:8000"
 
 
 # =========================================
@@ -27,75 +28,174 @@ st.set_page_config(
 st.markdown("""
 <style>
 
-/* Main dashboard background */
+/* Application background and main content */
 .stApp {
     background-color: #F4F7FB;
 }
 
-/* Sidebar background */
+[data-testid="stMain"] {
+    background-color: #F4F7FB;
+}
+
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+}
+
+/* Main content typography */
+[data-testid="stMain"] h1,
+[data-testid="stMain"] h2,
+[data-testid="stMain"] h3,
+[data-testid="stMain"] h4 {
+    color: #142D4E !important;
+    font-weight: 700 !important;
+}
+
+[data-testid="stMain"] p,
+[data-testid="stMain"] li,
+[data-testid="stMain"] label,
+[data-testid="stMain"] .stMarkdown {
+    color: #263238 !important;
+}
+
+/* Sidebar */
 [data-testid="stSidebar"] {
     background-color: #142D4E;
 }
 
-/* Sidebar text */
 [data-testid="stSidebar"] * {
     color: #FFFFFF !important;
 }
 
-/* Main headings */
-h1, h2, h3 {
-    color: #142D4E !important;
-    font-weight: 700;
-}
-
-/* Main paragraph text */
-section[data-testid="stMain"] p {
-    color: #263238 !important;
-}
-
-/* Main lists and bullet points */
-section[data-testid="stMain"] li,
-section[data-testid="stMain"] ul,
-section[data-testid="stMain"] ol {
-    color: #263238 !important;
-}
-
-/* Main markdown text */
-section[data-testid="stMain"] .stMarkdown,
-section[data-testid="stMain"] .stMarkdown p,
-section[data-testid="stMain"] .stMarkdown li {
-    color: #263238 !important;
+[data-testid="stSidebar"] [data-testid="stRadio"] label {
+    font-size: 15px;
+    padding-top: 5px;
+    padding-bottom: 5px;
 }
 
 /* KPI cards */
 [data-testid="stMetric"] {
     background-color: #FFFFFF;
-    padding: 20px;
-    border-radius: 10px;
+    padding: 18px;
+    border-radius: 12px;
     border: 1px solid #DCE5EF;
+    box-shadow: 0 2px 8px rgba(20, 45, 78, 0.05);
 }
 
-/* KPI labels */
 [data-testid="stMetricLabel"] {
     color: #64748B !important;
 }
 
-/* KPI values */
 [data-testid="stMetricValue"] {
     color: #142D4E !important;
 }
 
-/* Data tables */
+/* Tables */
 [data-testid="stDataFrame"] {
     border: 1px solid #DCE5EF;
     border-radius: 8px;
 }
 
 /* Buttons */
-.stButton button {
+.stButton > button {
     background-color: #142D4E;
-    color: #FFFFFF;
+    color: #FFFFFF !important;
+    border: 1px solid #142D4E;
     border-radius: 8px;
+    font-weight: 600;
+}
+
+.stButton > button:hover {
+    background-color: #1D426D;
+    border-color: #1D426D;
+    color: #FFFFFF !important;
+}
+
+/* Fix alert message visibility */
+[data-testid="stAlert"],
+[data-testid="stAlert"] p,
+[data-testid="stAlert"] div,
+[data-testid="stAlert"] span {
+    color: #FFFFFF !important;
+}
+
+
+/* About page content cards */
+.about-card {
+    background-color: #FFFFFF;
+    color: #263238 !important;
+    padding: 22px 24px;
+    border: 1px solid #DCE5EF;
+    border-radius: 12px;
+    margin: 10px 0 18px 0;
+    line-height: 1.7;
+}
+
+.about-card h3 {
+    color: #142D4E !important;
+    margin-top: 0;
+}
+
+.about-card p,
+.about-card li {
+    color: #263238 !important;
+    line-height: 1.75;
+}
+
+.about-card ul {
+    padding-left: 1.4rem;
+}
+
+/* Architecture card */
+.architecture-card {
+    width: 100%;
+    box-sizing: border-box;
+    background-color: #EAF1F8;
+    border: 1px solid #D5E1ED;
+    border-radius: 12px;
+    padding: 22px;
+    margin: 10px 0 18px 0;
+    overflow-x: auto;
+}
+
+.architecture-card h3 {
+    color: #142D4E !important;
+}
+
+.architecture-card pre {
+    color: #142D4E !important;
+    background-color: transparent !important;
+    font-size: 14px;
+    line-height: 1.5;
+    white-space: pre;
+    margin: 0;
+}
+
+/* Vision card */
+.vision-card {
+    background-color: #142D4E;
+    border-radius: 12px;
+    padding: 24px;
+    margin: 12px 0 18px 0;
+}
+
+.vision-card h3,
+.vision-card p {
+    color: #FFFFFF !important;
+}
+
+.vision-card p {
+    line-height: 1.75;
+}
+
+/* Footer */
+.app-footer {
+    text-align: center;
+    color: #64748B !important;
+    padding: 18px 8px;
+    border-top: 1px solid #DCE5EF;
+    margin-top: 28px;
+    font-size: 13px;
 }
 
 </style>
@@ -581,41 +681,56 @@ elif selected_page == "ℹ️ About Project":
         "Smart Agricultural Market Intelligence Platform"
     )
 
-    st.write(
-        "AgriPulse India is an end-to-end data analytics project "
-        "designed to analyze agricultural commodity prices across "
-        "Indian agricultural markets (mandis)."
-    )
-
-    st.divider()
+    st.markdown("""
+    <div class="about-card">
+        <h3>🌾 Project Overview</h3>
+        <p>
+            AgriPulse India is an end-to-end data analytics project
+            designed to analyze agricultural commodity prices across
+            Indian agricultural markets (mandis).
+        </p>
+        <p>
+            The platform brings together data processing, SQL-based
+            business analytics, an API backend, and interactive
+            dashboards to make agricultural market information easier
+            to explore.
+        </p>
+    </div>
+    """, unsafe_allow_html=True)
 
     # PROJECT OBJECTIVES
 
-    st.subheader("🎯 Project Objectives")
-
     st.markdown("""
-    - Analyze agricultural commodity prices across Indian markets.
-    - Compare commodity prices between states and markets.
-    - Identify expensive and affordable markets.
-    - Explore market-level price differences.
-    - Generate actionable insights from agricultural market data.
-    """)
-
-    st.divider()
+    <div class="about-card">
+        <h3>🎯 Project Objectives</h3>
+        <ul>
+            <li>Analyze agricultural commodity prices across Indian markets.</li>
+            <li>Compare commodity prices between states and markets.</li>
+            <li>Identify expensive and affordable markets.</li>
+            <li>Explore market-level price differences.</li>
+            <li>Generate actionable insights from agricultural market data.</li>
+        </ul>
+    </div>
+    """, unsafe_allow_html=True)
 
     # DATA SOURCE
 
-    st.subheader("📂 Data Source")
-
     st.markdown("""
-    **AGMARKNET – Agricultural Marketing Information System**
-
-    The project uses agricultural market price information,
-    including state, district, market, commodity, variety,
-    grade and minimum, maximum and modal prices.
-    """)
-
-    st.divider()
+    <div class="about-card">
+        <h3>📂 Data Source</h3>
+        <p><b>AGMARKNET – Agricultural Marketing Information System</b></p>
+        <p>
+            The project uses agricultural market price information,
+            including state, district, market, commodity, variety,
+            grade and minimum, maximum and modal prices.
+        </p>
+        <p>
+            The current dataset contains one day's market observations
+            (09 December 2026). It supports market comparisons, but it
+            should not be interpreted as a historical price trend.
+        </p>
+    </div>
+    """, unsafe_allow_html=True)
 
     # TECHNOLOGY STACK
 
@@ -625,75 +740,81 @@ elif selected_page == "ℹ️ About Project":
 
     with col1:
 
-        st.markdown("### 📊 Data Analytics")
-
-        st.write("Python")
-        st.write("Pandas")
-        st.write("NumPy")
-        st.write("Matplotlib")
-        st.write("Seaborn")
-        st.write("Statistics")
-
-        st.markdown("### 🗄️ Database")
-
-        st.write("MySQL")
-        st.write("SQL")
-        st.write("Analytical Views")
-        st.write("CTEs")
-        st.write("Window Functions")
+        st.markdown("""
+        <div class="about-card">
+            <h3>📊 Data Analytics</h3>
+            <ul>
+                <li>Python</li>
+                <li>Pandas</li>
+                <li>NumPy</li>
+                <li>Matplotlib</li>
+                <li>Seaborn</li>
+                <li>Statistics</li>
+            </ul>
+            <h3>🗄️ Database</h3>
+            <ul>
+                <li>MySQL</li>
+                <li>SQL Analytical Views</li>
+                <li>CTEs</li>
+                <li>Window Functions</li>
+            </ul>
+        </div>
+        """, unsafe_allow_html=True)
 
     with col2:
 
-        st.markdown("### ⚡ Backend")
+        st.markdown("""
+        <div class="about-card">
+            <h3>⚡ Backend</h3>
+            <ul>
+                <li>FastAPI</li>
+                <li>REST API</li>
+                <li>SQLAlchemy</li>
+            </ul>
+            <h3>🌐 Frontend</h3>
+            <ul>
+                <li>Streamlit</li>
+                <li>Pandas</li>
+                <li>Interactive Charts</li>
+            </ul>
+            <h3>📈 Visualization</h3>
+            <ul>
+                <li>Power BI</li>
+            </ul>
+        </div>
+        """, unsafe_allow_html=True)
 
-        st.write("FastAPI")
-        st.write("REST API")
-        st.write("SQLAlchemy")
+    # PROJECT ARCHITECTURE - FULL WIDTH
 
-        st.markdown("### 🌐 Frontend")
-
-        st.write("Streamlit")
-        st.write("Pandas")
-        st.write("Interactive Charts")
-
-        st.markdown("### 📈 Visualization")
-
-        st.write("Power BI")
-
-    # Following sections are outside the columns.
-
-    st.divider()
-
-    # PROJECT ARCHITECTURE
-
-    st.subheader("🏗️ Project Architecture")
-
-    st.code("""
-AGMARKNET DATA
-      |
-      v
+    st.markdown("""
+    <div class="architecture-card">
+        <h3>🏗️ Project Architecture</h3>
+        <pre>
+AGMARKNET DATA SOURCE
+          |
+          v
 PYTHON DATA PROCESSING
-      |
-      v
+          |
+          v
 DATA CLEANING & EDA
-      |
-      v
+          |
+          v
 MYSQL DATABASE
-      |
-      v
+          |
+          v
 SQL BUSINESS ANALYTICS
-      |
-      v
+          |
+          v
 FASTAPI BACKEND
-      |
-      v
+          |
+          v
 STREAMLIT APPLICATION
-      |
-      v
+          |
+          v
 POWER BI DASHBOARD
-    """, language="text")
-
-    st.divider()
+        </pre>
+    </div>
+    """, unsafe_allow_html=True)
 
     # PROJECT DATASET
 
@@ -716,33 +837,32 @@ POWER BI DASHBOARD
         "29"
     )
 
-    st.divider()
-
     # PROJECT VISION
 
-    st.subheader("🌾 Project Vision")
-
-    st.success(
-        "Turning Agricultural Market Data into Actionable Intelligence."
-    )
+    st.markdown("""
+    <div class="vision-card">
+        <h3>🌾 Project Vision</h3>
+        <p>
+            Turning Agricultural Market Data into Actionable Intelligence.
+        </p>
+        <p>
+            The project can be extended with historical price data,
+            automated data ingestion, weather information, and
+            commodity price forecasting as future enhancements.
+        </p>
+    </div>
+    """, unsafe_allow_html=True)
 
 
 # =========================================
 # 10. COMMON FOOTER
 # =========================================
 
-st.divider()
-
-st.subheader("🌾 AgriPulse India")
-
-st.caption(
-    "Agricultural Market Intelligence Platform"
-)
-
-st.caption(
-    "Built using Python | MySQL | FastAPI | Streamlit | Power BI"
-)
-
-st.caption(
-    "End-to-End Data Analytics Capstone Project"
-)
+st.markdown("""
+<div class="app-footer">
+    <b>🌾 AgriPulse India</b><br>
+    Agricultural Market Intelligence Platform<br>
+    Built using Python | MySQL | FastAPI | Streamlit | Power BI<br>
+    End-to-End Data Analytics Capstone Project
+</div>
+""", unsafe_allow_html=True)
